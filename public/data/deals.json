@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26T19:44:35.293Z",
-  "totalDeals": 145,
+  "updatedAt": "2026-12-26T23:24:14.981Z",
+  "totalDeals": 146,
   "couponDeals": 14,
-  "directAsinDeals": 114,
+  "directAsinDeals": 115,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 58,
+      "portatil": 59,
       "barra": 27,
       "hifi": 14,
       "subwoofer": 4,
@@ -29,7 +29,7 @@
       "Ultimate Ears": 4,
       "Amazon Echo": 5,
       "Tribit": 1,
-      "Bose": 9,
+      "Bose": 10,
       "Sony": 15,
       "Ultimea": 4,
       "Marshall": 12,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1389
+      "ms": 1114
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 998
+      "ms": 1078
     },
     {
       "id": "slickdeals_speaker",
@@ -79,8 +79,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 1076
+      "itemsKept": 10,
+      "ms": 1151
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 940
+      "ms": 922
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 884
+      "ms": 1185
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 569
+      "ms": 912
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 673
+      "ms": 884
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 890
+      "ms": 989
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 843
+      "ms": 1072
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 797
+      "ms": 947
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 576
+      "ms": 815
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 633
+      "ms": 771
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 834
+      "ms": 1087
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 976
+      "ms": 1097
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 623
+      "ms": 924
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 420
+      "ms": 926
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 645
+      "ms": 895
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 981
+      "ms": 908
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1141
+      "ms": 859
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 1183
+      "ms": 877
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 477
+      "ms": 729
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 312
+      "ms": 591
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 452
+      "ms": 428
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 15,
-      "ms": 339
+      "ms": 253
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 320
+      "ms": 474
     }
   ],
   "deals": [
@@ -4169,6 +4169,41 @@
       "publishedAt": "2026-12-04T13:15:49.000Z",
       "sources": [
         "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GLH9D157",
+      "asin": "B0GLH9D157",
+      "hasDirectAsin": true,
+      "title": "[AC] $249 | Bose Lifestyle Ultra Speaker",
+      "brand": "Bose",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 249,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GLH9D157",
+      "dealUrl": "https://slickdeals.net/f/20592123-ac-249-bose-lifestyle-ultra-speaker-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20Bose%20Lifestyle%20Ultra%20Speaker%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23084199.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Amazon [amazon.com] has *Bose Lifestyle Ultra Speaker* for $299 - $50 at checkout = *$249*. *Shipping is free*. * Black [amazon.com] * White [amazon.com] *Savings* Save $",
+      "publishedAt": "2026-12-26T19:52:19.000Z",
+      "sources": [
+        "Slickdeals"
       ],
       "curatorPick": false
     },
