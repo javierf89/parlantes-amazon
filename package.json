@@ -1,0 +1,16 @@
+{
+  "name": "parlantes-amazon",
+  "version": "1.0.0",
+  "description": "Radar en vivo de los parlantes más baratos de Amazon con enlaces directos y cupones, desplegado en Cloudflare Workers con respaldo en GitHub Actions.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "fetch": "node scripts/fetch-deals.mjs",
+    "verify": "node scripts/verify-deals.mjs",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

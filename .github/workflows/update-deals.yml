@@ -1,0 +1,39 @@
+name: Actualizar Ofertas de Parlantes Amazon
+
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  update-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clonar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Obtener ofertas y cupones más recientes
+        run: node scripts/fetch-deals.mjs
+
+      - name: Verificar integridad de datos
+        run: node scripts/verify-deals.mjs
+
+      - name: Confirmar y subir si hay cambios
+        run: |
+          if git diff --quiet public/data/deals.json; then
+            echo "Sin cambios en public/data/deals.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/deals.json
+          git commit -m "chore(data): actualizar ofertas de parlantes Amazon [skip ci]"
+          git push

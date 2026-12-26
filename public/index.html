@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parlantes Amazon — Los más baratos con link directo y cupones</title>
+  <meta name="description" content="Radar en vivo de los parlantes Bluetooth, barras de sonido y bocinas más baratas de Amazon. Incluye enlaces directos, códigos promocionales copiables y cupones en página.">
+  <meta property="og:title" content="Parlantes Amazon — Radar de Precios y Cupones">
+  <meta property="og:description" content="Encuentra siempre los parlantes más baratos de Amazon ordenados de menor a mayor precio, con enlaces directos y cupones activos.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brand-link" aria-label="Parlantes Amazon inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="6" y="3" width="20" height="26" rx="5" fill="currentColor"/>
+            <circle cx="16" cy="10.5" r="2.6" fill="var(--surface)"/>
+            <circle cx="16" cy="20.5" r="5.2" stroke="var(--surface)" stroke-width="2.2"/>
+            <circle cx="16" cy="20.5" r="2.1" fill="var(--accent)"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Parlantes Amazon</strong>
+          <small>Precios y cupones en vivo</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <span class="sync-status" id="sync-status" aria-live="polite">Cargando datos...</span>
+        <button type="button" class="btn btn-secondary btn-sm" id="refresh-btn" title="Consultar nuevas ofertas ahora">
+          <svg class="icon-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
+            <path d="M21 3v6h-6"/>
+          </svg>
+          <span>Actualizar</span>
+        </button>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Los parlantes más baratos de Amazon, siempre con link y cupón</h1>
+          <p class="hero-subtitle">
+            Ordenados de menor a mayor precio desde fuentes verificadas en tiempo real. Copia códigos promocionales o salta directo a Amazon para aplicar cupones en página.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#ofertas" class="btn btn-primary" id="hero-deals-cta">Ver ofertas de hoy</a>
+            <a href="#amazon-builder" class="btn btn-ghost" id="hero-builder-cta">Buscador directo de cupones ↓</a>
+          </div>
+        </div>
+
+        <div class="metrics-strip" aria-label="Resumen de ofertas actuales">
+          <div class="metric-cell">
+            <span class="metric-label">Más barato hoy</span>
+            <strong class="metric-value mono" id="metric-cheapest">—</strong>
+          </div>
+          <div class="metric-cell">
+            <span class="metric-label">Ofertas activas</span>
+            <strong class="metric-value mono" id="metric-total">—</strong>
+          </div>
+          <button type="button" class="metric-cell metric-cell-action" id="metric-coupons-btn" title="Filtrar solo parlantes con cupón">
+            <span class="metric-label">Con cupón</span>
+            <strong class="metric-value metric-coupon mono" id="metric-coupons">—</strong>
+            <span class="metric-hint">Filtrar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-band" aria-label="Filtros de parlantes">
+      <div class="container controls-inner">
+        <div class="controls-top-row">
+          <div class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.3-4.3"/>
+            </svg>
+            <input type="search" id="search-input" placeholder="Buscar marca, modelo (JBL, Bose, Anker, Echo, barra...)" aria-label="Buscar parlantes">
+          </div>
+
+          <button type="button" class="coupon-filter-btn" id="coupon-only-toggle" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/>
+              <path d="M13 5v2M13 17v2M13 11v2"/>
+            </svg>
+            <span>Solo con cupón</span>
+          </button>
+
+          <div class="select-wrap">
+            <label for="sort-select" class="sr-only">Ordenar resultados</label>
+            <select id="sort-select">
+              <option value="price-asc">Más baratos primero</option>
+              <option value="discount-desc">Mayor descuento</option>
+              <option value="coupons-first">Cupones primero</option>
+              <option value="newest">Más recientes</option>
+            </select>
+          </div>
+
+          <div class="currency-control" role="group" aria-label="Moneda de visualización">
+            <button type="button" class="curr-btn is-active" id="curr-usd" data-currency="USD" aria-pressed="true">USD $</button>
+            <button type="button" class="curr-btn" id="curr-hnl" data-currency="HNL" aria-pressed="false">HNL L</button>
+          </div>
+        </div>
+
+        <div class="controls-bottom-row">
+          <div class="chip-group" id="category-chips" role="tablist" aria-label="Categorías de parlantes">
+            <button type="button" class="chip is-active" data-category="all" id="cat-all">Todos</button>
+            <button type="button" class="chip" data-category="portatil" id="cat-portatil">Bluetooth Portátil</button>
+            <button type="button" class="chip" data-category="barra" id="cat-barra">Barra de Sonido</button>
+            <button type="button" class="chip" data-category="escritorio" id="cat-escritorio">Estudio / PC</button>
+            <button type="button" class="chip" data-category="inteligente" id="cat-inteligente">Inteligente</button>
+            <button type="button" class="chip" data-category="fiesta" id="cat-fiesta">Fiesta / Karaoke</button>
+          </div>
+
+          <div class="price-ceiling-group" id="price-chips" role="group" aria-label="Precio máximo">
+            <span class="group-label">Tope:</span>
+            <button type="button" class="chip chip-sm is-active" data-max="0" id="max-all">Todos</button>
+            <button type="button" class="chip chip-sm" data-max="25" id="max-25">≤ $25</button>
+            <button type="button" class="chip chip-sm" data-max="50" id="max-50">≤ $50</button>
+            <button type="button" class="chip chip-sm" data-max="100" id="max-100">≤ $100</button>
+          </div>
+        </div>
+
+        <div class="hnl-rate-bar" id="hnl-rate-bar" hidden>
+          <label for="hnl-rate-input">Tasa de referencia aproximada (1 USD =</label>
+          <input type="number" id="hnl-rate-input" value="25.50" min="15" max="40" step="0.05" inputmode="decimal">
+          <span>HNL). Los precios reales en Amazon se cobran en USD.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="deals-section" id="ofertas" aria-label="Lista de parlantes en oferta">
+      <div class="container">
+        <div class="section-meta">
+          <h2 id="results-heading">Ofertas ordenadas por precio</h2>
+          <span class="results-count" id="results-count" aria-live="polite">Cargando...</span>
+        </div>
+
+        <div class="deals-grid" id="deals-grid">
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+          <div class="skeleton-card" aria-hidden="true"></div>
+        </div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-title">No hay parlantes que coincidan con tus filtros.</p>
+          <p class="empty-desc">Prueba quitar el filtro de cupón o subir el tope de precio para ver más resultados.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">Restablecer filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="builder-section" id="amazon-builder" aria-label="Buscador directo en Amazon">
+      <div class="container">
+        <div class="builder-layout">
+          <div class="builder-intro">
+            <p class="eyebrow">Tiempo real en Amazon</p>
+            <h2>Generador de búsqueda: más baratos y cupones</h2>
+            <p class="builder-desc">
+              Abre Amazon ya filtrado por categoría, rango mínimo desde $10 (para evitar cables o fundas), ordenado de menor a mayor precio y listo para aplicar cupones oficiales.
+            </p>
+
+            <div class="shortcuts-block">
+              <span class="group-label">Accesos rápidos</span>
+              <div class="shortcuts-grid">
+                <a class="shortcut-link" id="quick-under-25" href="https://www.amazon.com/s?k=bluetooth+speaker&rh=n%3A7073956011%2Cp_36%3A1000-2500&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                  <span>Bluetooth &lt; $25</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="shortcut-link" id="quick-25-off" href="https://www.amazon.com/s?k=bluetooth+speaker&i=electronics&rh=n%3A7073956011%2Cp_36%3A1000-&pct-off=25-&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                  <span>25%+ de descuento</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="shortcut-link shortcut-coupon" id="quick-coupons-hub" href="https://www.amazon.com/coupons" target="_blank" rel="noopener noreferrer">
+                  <span>Centro de cupones Amazon</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a class="shortcut-link" id="quick-4stars" href="https://www.amazon.com/s?k=bluetooth+speaker&rh=n%3A7073956011%2Cp_36%3A1000-%2Cp_72%3A2661618011&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                  <span>4+ estrellas más baratos</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="builder-panel">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="builder-market">Tienda Amazon</label>
+                <select id="builder-market">
+                  <option value="US">Amazon US (amazon.com)</option>
+                  <option value="MX">Amazon México (amazon.com.mx)</option>
+                  <option value="ES">Amazon España (amazon.es)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="builder-category">Tipo de parlante</label>
+                <select id="builder-category">
+                  <option value="portable">Bluetooth Portátil</option>
+                  <option value="outdoor">Exterior / Resistente</option>
+                  <option value="soundbar">Barra de Sonido</option>
+                  <option value="studio">Estudio / PC</option>
+                  <option value="smart">Inteligente / Alexa</option>
+                  <option value="all">Todos los parlantes</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="builder-max-price">Precio máximo</label>
+              <select id="builder-max-price">
+                <option value="15">Hasta $15</option>
+                <option value="25" selected>Hasta $25</option>
+                <option value="40">Hasta $40</option>
+                <option value="60">Hasta $60</option>
+                <option value="100">Hasta $100</option>
+                <option value="200">Hasta $200</option>
+              </select>
+            </div>
+
+            <div class="checkbox-row">
+              <label class="check-label">
+                <input type="checkbox" id="builder-stars" checked>
+                <span>4+ estrellas</span>
+              </label>
+              <label class="check-label">
+                <input type="checkbox" id="builder-discount">
+                <span>Solo 20%+ OFF</span>
+              </label>
+              <label class="check-label">
+                <input type="checkbox" id="builder-sold-amz">
+                <span>Vendido por Amazon</span>
+              </label>
+            </div>
+
+            <div class="url-preview-wrap">
+              <span class="url-preview-label">Enlace generado</span>
+              <code class="url-preview mono" id="builder-url-preview">https://www.amazon.com/...</code>
+            </div>
+
+            <div class="builder-actions">
+              <a class="btn btn-primary" id="builder-open-search" href="https://www.amazon.com/s?k=bluetooth+speaker&s=price-asc-rank" target="_blank" rel="noopener noreferrer">
+                Abrir en Amazon (Más baratos) ↗
+              </a>
+              <a class="btn btn-coupon" id="builder-open-coupons" href="https://www.amazon.com/coupons" target="_blank" rel="noopener noreferrer">
+                Abrir Cupones de Amazon ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-brand">Parlantes Amazon</p>
+        <p class="footer-note" id="footer-sources">
+          Actualización automática cada 2 horas en Cloudflare Workers y cada 4 horas en GitHub Actions.
+        </p>
+        <p class="footer-disclaimer">
+          Los precios, existencias y cupones de Amazon cambian sin previo aviso. Verifica el precio final y la casilla del cupón antes de completar tu compra.
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/javierf89/parlantes-amazon" target="_blank" rel="noopener noreferrer" id="footer-github-link">Repositorio GitHub ↗</a>
+        <a href="/api/health" target="_blank" rel="noopener noreferrer" id="footer-health-link">Estado API (/api/health) ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
