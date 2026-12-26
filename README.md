@@ -1,55 +1,36 @@
-# Parlantes Amazon — Radar de Precios y Cupones
+# Parlantes Amazon — Radar en Vivo de Precios y Cupones
 
-Aplicación web en español desplegada en **Cloudflare Workers** con respaldo automático en **GitHub Actions** para encontrar siempre los parlantes más baratos de Amazon con enlace directo (`amazon.com/dp/{ASIN}` cuando está disponible), códigos promocionales copiables y cupones en página.
+Aplicación web en español desplegada en **Cloudflare Workers** con respaldo automático en **GitHub Actions** para rastrear **en vivo** todos los parlantes de Amazon con enlace directo (`amazon.com/dp/{ASIN}` cuando está disponible), búsqueda en tiempo real, filtros completos, códigos promocionales copiables y cupones en página.
 
 ## Enlaces en vivo
 
 - **Web pública (Cloudflare Workers):** https://parlantes-amazon.cruzjostin987.workers.dev
 - **Estado de la API:** https://parlantes-amazon.cruzjostin987.workers.dev/api/health
-- **Endpoint JSON:** https://parlantes-amazon.cruzjostin987.workers.dev/api/deals
+- **Endpoint JSON en vivo:** https://parlantes-amazon.cruzjostin987.workers.dev/api/deals
+- **Búsqueda en vivo bajo demanda:** `https://parlantes-amazon.cruzjostin987.workers.dev/api/search?q=jbl`
 - **Repositorio GitHub:** https://github.com/javierf89/parlantes-amazon
 
-## Qué incluye
+## Novedades clave
 
-- **Lista ordenada de menor a mayor precio** con parlantes verificados de Amazon (excluye cables, soportes, estuches y otros accesorios).
-- **Cupones reales detectados automáticamente**:
-  - **Códigos promocionales** con botón *Copiar código*.
-  - **Cupones en página** (*clip coupon*) con monto o porcentaje de ahorro cuando está disponible.
-- **Filtros instantáneos**: buscador por marca/modelo, categorías (*Bluetooth Portátil*, *Barra de Sonido*, *Estudio / PC*, *Inteligente*, *Fiesta / Karaoke*), tope de precio (`≤ $25`, `≤ $50`, `≤ $100`), interruptor *Solo con cupón* y ordenación múltiple.
-- **Conversión opcional USD / HNL** con tasa de referencia editable (aproximada).
-- **Generador de búsqueda directa en Amazon** (`s=price-asc-rank`, mínimo `$10` para evitar accesorios, nodos verificados de US, y accesos directos al Centro Oficial de Cupones de Amazon US, México y España).
-- **Tema claro y oscuro** persistente en el navegador.
+- **Actualización en vivo real**:
+  - Sondeo automático en pantalla cada **60 segundos** con indicador **En vivo · actualiza en XXs**, pausa automática cuando la pestaña está oculta y botón **Auto** para activar/pausar.
+  - Detección de cambios en tiempo real: etiquetas **Nuevo** y **Bajó \$X.XX** con aviso discreto cuando llegan nuevas ofertas o bajadas de precio.
+  - **Cloudflare Workers** usa caché *stale-while-revalidate* (`no-store` hacia el navegador) + Cron Trigger cada **15 minutos**.
+  - **GitHub Actions** respalda y valida `public/data/deals.json` cada **hora**.
+- **Todos los parlantes de Amazon (8 categorías)**:
+  - *Bluetooth Portátil*, *Barras de Sonido*, *Hi-Fi / Bookshelf*, *Subwoofers*, *Estudio / PC*, *Inteligente / Wi-Fi*, *Fiesta / Exterior* y *Auto / Marino* — cada pestaña muestra su conteo en vivo.
+- **Filtros completos y búsqueda en vivo**:
+  - Buscador local + botón **Buscar en vivo** (`/api/search?q=...`) que consulta ofertas adicionales directamente en tiempo real.
+  - Filtro de cupón (*Todos*, *Solo con cupón*, *Solo código promocional*, *Solo cupón en página*).
+  - Filtro por **Marca** (dinámico con conteo real), **Precio Mín/Máx**, topes rápidos (`≤ $25`, `≤ $50`, `≤ $100`, `≤ $250`), **Descuento mínimo** (`15%+`, `30%+`, `50%+`) y atributos (*Link directo ASIN*, *Envío gratis US*, *Prime*, *Impermeable / IPX*).
+  - Franja de **filtros activos** removibles uno a uno y botón *Limpiar filtros*.
+  - Conversión opcional **USD / HNL** (con tasa aproximada editable) y tema claro/oscuro.
+- **Generador directo de búsqueda en Amazon**: cubre los 9 tipos de parlantes con rango `Mín / Máx` exacto en USD, `price-asc-rank` y acceso al Centro Oficial de Cupones de Amazon US, México y España.
 
-## Arquitectura híbrida (Cloudflare + GitHub)
+## Fuentes utilizadas (16 feeds RSS en vivo)
 
-```text
-parlantes-amazon/
-├── .github/workflows/update-deals.yml   # Cron cada 4h -> actualiza public/data/deals.json
-├── public/
-│   ├── index.html                       # Interfaz semántica en español
-│   ├── styles.css                       # Sistema visual editorial responsivo + modo oscuro
-│   ├── app.js                           # Filtros, cupones, HNL/USD y generador Amazon
-│   ├── favicon.svg
-│   └── data/deals.json                  # Instantánea verificada (respaldo de GitHub)
-├── scripts/
-│   ├── fetch-deals.mjs                  # Extrae y fusiona ofertas RSS en Node.js
-│   └── verify-deals.mjs                 # Valida orden, URLs, exclusiones y códigos
-├── src/
-│   ├── worker.js                        # Worker: /api/deals, /api/health, KV y Cron cada 2h
-│   └── lib/deals-engine.mjs             # Motor RSS compartido (Node 22 + V8 Workers)
-└── wrangler.jsonc                       # Assets estáticos + binding KV + Cron Trigger
-```
-
-### Doble sincronización automática
-1. **Cloudflare Worker (`src/worker.js`)** guarda el catálogo en **Cloudflare KV** (`PARLANTES_DEALS_KV`) y lo actualiza automáticamente cada **2 horas** mediante un Cron Trigger, además de responder bajo demanda en `/api/deals?refresh=1` (con enfriamiento de 2 minutos para evitar abusos).
-2. **GitHub Actions (`.github/workflows/update-deals.yml`)** ejecuta `scripts/fetch-deals.mjs` y `scripts/verify-deals.mjs` cada **4 horas** y publica cualquier cambio en `public/data/deals.json`, que el Worker usa en paralelo como respaldo si alguna fuente limita peticiones desde el borde.
-
-## Fuentes utilizadas
-
-- Slickdeals RSS (búsquedas específicas de parlantes Bluetooth, parlantes, barras de sonido y cupones de Amazon)
-- DealNews RSS (categorías de Amazon *Portable Speakers* y *Speakers*)
-
-> **Nota:** Para integrar en el futuro la **Amazon Creators API** oficial (o Keepa/SerpApi), basta con añadir un nuevo proveedor en `src/lib/deals-engine.mjs` y guardar las credenciales como secretos de Cloudflare Workers (`npx wrangler secret put ...`).
+- **Slickdeals RSS (13 búsquedas)**: Bluetooth, portátiles, parlantes generales, barras de sonido, bookshelf, PC, monitores de estudio, subwoofers, Echo Dot, Sonos, fiesta/karaoke, auto/marino y cupones de Amazon.
+- **DealNews RSS (3 categorías Amazon)**: *Portable Speakers*, *Speakers* y *Home Theater Systems*.
 
 ## Desarrollo y comandos
 

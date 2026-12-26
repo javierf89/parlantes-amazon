@@ -6,12 +6,29 @@
 export const USER_AGENT =
   'ParlantesAmazonBot/1.0 (+https://github.com/javierf89/parlantes-amazon)';
 
+export const CATEGORIES = [
+  { slug: 'portatil', label: 'Bluetooth Portátil' },
+  { slug: 'barra', label: 'Barras de Sonido' },
+  { slug: 'hifi', label: 'Hi-Fi / Bookshelf' },
+  { slug: 'subwoofer', label: 'Subwoofers' },
+  { slug: 'escritorio', label: 'Estudio / PC' },
+  { slug: 'inteligente', label: 'Inteligente / Wi-Fi' },
+  { slug: 'fiesta', label: 'Fiesta / Exterior' },
+  { slug: 'auto', label: 'Auto / Marino' },
+];
+
 export const SLICKDEALS_FEEDS = [
   {
     id: 'slickdeals_bt',
     label: 'Slickdeals Bluetooth',
     provider: 'slickdeals',
     url: 'https://slickdeals.net/newsearch.php?rss=1&q=bluetooth+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_portable',
+    label: 'Slickdeals Portátiles',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=portable+speaker&searcharea=deals&searchin=title&isUserSearch=1',
   },
   {
     id: 'slickdeals_speaker',
@@ -24,6 +41,54 @@ export const SLICKDEALS_FEEDS = [
     label: 'Slickdeals Barras',
     provider: 'slickdeals',
     url: 'https://slickdeals.net/newsearch.php?rss=1&q=soundbar&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_bookshelf',
+    label: 'Slickdeals Bookshelf',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=bookshelf+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_computer',
+    label: 'Slickdeals PC',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=computer+speakers&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_studio',
+    label: 'Slickdeals Estudio',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=studio+monitor&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_subwoofer',
+    label: 'Slickdeals Subwoofers',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=subwoofer&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_smart',
+    label: 'Slickdeals Echo',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=echo+dot&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_sonos',
+    label: 'Slickdeals Sonos',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=sonos&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_party',
+    label: 'Slickdeals Fiesta/Karaoke',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=karaoke+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_car',
+    label: 'Slickdeals Auto/Marino',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=car+speaker&searcharea=deals&searchin=title&isUserSearch=1',
   },
   {
     id: 'slickdeals_coupon',
@@ -46,6 +111,12 @@ export const DEALNEWS_FEEDS = [
     provider: 'dealnews',
     url: 'https://www.dealnews.com/s313/Amazon/c147/Electronics/Audio-Components/Speakers/?rss=1',
   },
+  {
+    id: 'dealnews_hometheater',
+    label: 'DealNews Home Theater',
+    provider: 'dealnews',
+    url: 'https://www.dealnews.com/s313/Amazon/c148/Electronics/Audio-Components/Home-Theater-Systems/?rss=1',
+  },
 ];
 
 export const INCLUDE_SPEAKER_KEYWORDS = [
@@ -57,10 +128,19 @@ export const INCLUDE_SPEAKER_KEYWORDS = [
   'echo dot',
   'echo pop',
   'echo studio',
+  'echo spot',
+  'echo show',
   'homepod',
   'sonos',
   'studio monitor',
   'bookshelf',
+  'floorstanding',
+  'tower speaker',
+  'center channel',
+  'home theater',
+  'stereo system',
+  'marine speaker',
+  'coaxial',
   'partybox',
   'soundlink',
   'soundcore',
@@ -76,6 +156,14 @@ export const INCLUDE_SPEAKER_KEYWORDS = [
   'jbl xtreme',
   'marshall',
   'karaoke machine',
+  'bose tv',
+  'klipsch',
+  'polk audio',
+  'edifier',
+  'creative pebble',
+  'logitech z',
+  'kicker',
+  'pioneer',
 ];
 
 export const EXCLUDE_KEYWORDS = [
@@ -85,10 +173,17 @@ export const EXCLUDE_KEYWORDS = [
   'hdmi 2.1',
   'power cord',
   'replacement cord',
+  'speaker wire',
+  'audio cable',
+  'aux cable',
+  'rca cable',
+  'optical cable',
   'wall mount',
   'ceiling mount',
   'floor stand',
   'speaker stand',
+  'microphone stand',
+  'boom arm',
   'carrying case',
   'travel case',
   'hard case',
@@ -101,6 +196,12 @@ export const EXCLUDE_KEYWORDS = [
   'carplay',
   'android auto',
   'laptop extender',
+  'laptop',
+  'galaxy book',
+  'macbook',
+  'chromebook',
+  'notebook',
+  'tablet',
   'gaming monitor',
   'ultragear',
   'oled',
@@ -109,13 +210,26 @@ export const EXCLUDE_KEYWORDS = [
   'hdmi matrix',
   'video recorder',
   'smartwatch',
-  'earbuds',
+  'intercom',
+  'helmet',
+  'over-ear',
+  'over the ear',
+  'on-ear',
+  'gaming headset',
+  'earphone',
+  'earbud',
   'in-ear',
   'headphones',
   'headset',
+  'sound card',
   'bluetooth adapter',
   'transmitter',
   'receiver only',
+  'turntable',
+  'cd player only',
+  'mp3 player',
+  'walkie talkie',
+  'baby monitor',
   'amplifier',
 ];
 
@@ -150,21 +264,50 @@ const COUPON_STOPWORDS = new Set([
 const KNOWN_BRANDS = [
   { name: 'Amazon Basics', patterns: [/\bamazon\s*basics\b/i] },
   { name: 'Amazon Echo', patterns: [/\becho\s+(?:dot|pop|studio|show|spot)\b/i] },
+  { name: 'Apple HomePod', patterns: [/\bhomepod\b/i] },
   { name: 'JBL', patterns: [/\bjbl\b/i] },
   { name: 'Bose', patterns: [/\bbose\b/i] },
   { name: 'Anker / Soundcore', patterns: [/\bsoundcore\b/i, /\banker\b/i] },
   { name: 'Sony', patterns: [/\bsony\b/i] },
   { name: 'LG', patterns: [/\blg\b/i, /\bxboom\b/i] },
+  { name: 'Samsung', patterns: [/\bsamsung\b/i] },
   { name: 'Marshall', patterns: [/\bmarshall\b/i] },
   { name: 'Edifier', patterns: [/\bedifier\b/i] },
   { name: 'Klipsch', patterns: [/\bklipsch\b/i] },
   { name: 'Ultimea', patterns: [/\bultimea\b/i] },
   { name: 'Sonos', patterns: [/\bsonos\b/i] },
+  { name: 'Polk Audio', patterns: [/\bpolk(?:\s+audio)?\b/i] },
+  { name: 'Kicker', patterns: [/\bkicker\b/i] },
+  { name: 'Pioneer', patterns: [/\bpioneer\b/i] },
+  { name: 'Alpine', patterns: [/\balpine\b/i] },
+  { name: 'Kenwood', patterns: [/\bkenwood\b/i] },
+  { name: 'Rockford Fosgate', patterns: [/\brockford\s+fosgate\b/i] },
+  { name: 'Skar Audio', patterns: [/\bskar\s+audio\b/i] },
+  { name: 'KEF', patterns: [/\bkef\b/i] },
+  { name: 'ELAC', patterns: [/\belac\b/i] },
+  { name: 'Fluance', patterns: [/\bfluance\b/i] },
+  { name: 'Micca', patterns: [/\bmicca\b/i] },
+  { name: 'Mackie', patterns: [/\bmackie\b/i] },
+  { name: 'PreSonus', patterns: [/\bpresonus\b/i] },
+  { name: 'KRK', patterns: [/\bkrk\b/i] },
+  { name: 'Audioengine', patterns: [/\baudioengine\b/i] },
+  { name: 'Philips', patterns: [/\bphilips\b/i] },
+  { name: 'ION', patterns: [/\bion\s+audio\b/i, /\bion\b/i] },
+  { name: 'Ultimate Ears', patterns: [/\bultimate\s+ears\b/i, /\bmegaboom\b/i, /\bwonderboom\b/i] },
+  { name: 'W-King', patterns: [/\bw-?king\b/i] },
+  { name: 'Roku', patterns: [/\broku\b/i] },
+  { name: 'Bang & Olufsen', patterns: [/\bbang\s*&\s*olufsen\b/i, /\bbeosound\b/i] },
+  { name: 'Sennheiser', patterns: [/\bsennheiser\b/i] },
+  { name: 'Denon', patterns: [/\bdenon\b/i] },
+  { name: 'Onkyo', patterns: [/\bonkyo\b/i] },
+  { name: 'Monoprice', patterns: [/\bmonoprice\b/i] },
+  { name: 'Dayton Audio', patterns: [/\bdayton\s+audio\b/i] },
+  { name: 'Pyle', patterns: [/\bpyle\b/i] },
+  { name: 'PWBSLAI', patterns: [/\bpwbslai\b/i] },
   { name: 'Tribit', patterns: [/\btribit\b/i] },
   { name: 'Tozo', patterns: [/\btozo\b/i] },
   { name: 'DeWalt', patterns: [/\bdewalt\b/i] },
   { name: 'Hisense', patterns: [/\bhisense\b/i] },
-  { name: 'Polk', patterns: [/\bpolk\b/i] },
   { name: 'Yamaha', patterns: [/\byamaha\b/i] },
   { name: 'Logitech', patterns: [/\blogitech\b/i] },
   { name: 'Creative', patterns: [/\bcreative\b/i] },
@@ -343,7 +486,6 @@ export function isConfirmedAmazon(item, provider, rawBlob) {
     if (item.dnRetailer && item.dnRetailer.toLowerCase() === 'amazon') return true;
     return false;
   }
-  // Slickdeals check
   const lower = rawBlob.toLowerCase();
   if (lower.includes('data-store-slug="amazon"')) return true;
   if (lower.includes('data-product-exitwebsite="amazon.com"')) return true;
@@ -375,14 +517,14 @@ export function extractPrices(item, plainText, provider) {
 
   if (provider === 'dealnews' && item.dnPrice) {
     const p = parseNumber(item.dnPrice);
-    if (p !== null && p >= 5 && p <= 2500) price = p;
+    if (p !== null && p >= 5 && p <= 3500) price = p;
   }
 
   if (price === null && provider === 'slickdeals') {
     const eqMatch = cleanedBody.match(/=\s*\$(\d{1,4}(?:,\d{3})*(?:\.\d{2})?)/);
     if (eqMatch) {
       const p = parseNumber(eqMatch[1]);
-      if (p !== null && p >= 5 && p <= 2500) price = p;
+      if (p !== null && p >= 5 && p <= 3500) price = p;
     }
   }
 
@@ -390,7 +532,7 @@ export function extractPrices(item, plainText, provider) {
     const titleMatch = cleanedTitle.match(/\$(\d{1,4}(?:,\d{3})*(?:\.\d{2})?)/);
     if (titleMatch) {
       const p = parseNumber(titleMatch[1]);
-      if (p !== null && p >= 5 && p <= 2500) price = p;
+      if (p !== null && p >= 5 && p <= 3500) price = p;
     }
   }
 
@@ -398,13 +540,12 @@ export function extractPrices(item, plainText, provider) {
     const forMatch = cleanedBody.match(/\bfor\s+\*?\$(\d{1,4}(?:,\d{3})*(?:\.\d{2})?)/i);
     if (forMatch) {
       const p = parseNumber(forMatch[1]);
-      if (p !== null && p >= 5 && p <= 2500) price = p;
+      if (p !== null && p >= 5 && p <= 3500) price = p;
     }
   }
 
-  if (price === null) return { price: null, originalPrice: null, discountPct: null };
+  if (price === null) return { price: null, originalPrice: null, discountPct: null, savingsUsd: 0 };
 
-  // Extract original / reference price
   const origCandidates = [];
   const origPatterns = [
     /on\s+sale\s+for\s+\$(\d{1,4}(?:,\d{3})*(?:\.\d{2})?)\s*-\s*\$/i,
@@ -428,7 +569,6 @@ export function extractPrices(item, plainText, provider) {
 
   let originalPrice = origCandidates.length ? Math.max(...origCandidates) : null;
 
-  // Handle "28% off the regular price" / "$20 off" when original price is omitted
   if (originalPrice === null) {
     const pctMatch = cleanedBody.match(/\b(\d{2})%\s*off\b/i);
     if (pctMatch) {
@@ -442,12 +582,17 @@ export function extractPrices(item, plainText, provider) {
     }
   }
 
+  const savingsUsd =
+    originalPrice && originalPrice > price
+      ? Math.round((originalPrice - price) * 100) / 100
+      : 0;
+
   const discountPct =
     originalPrice && originalPrice > price
       ? Math.round(((originalPrice - price) / originalPrice) * 100)
       : null;
 
-  return { price, originalPrice, discountPct };
+  return { price, originalPrice, discountPct, savingsUsd };
 }
 
 export function extractAsin(rawBlob) {
@@ -490,7 +635,6 @@ export function extractCoupon(title, plainText) {
     const hasDigit = /\d/.test(code);
     if (!hasDigit && code.length < 6) continue;
 
-    // Extract nearby discount amount if mentioned
     const windowStart = Math.max(0, codeMatch.index - 80);
     const windowEnd = Math.min(combined.length, codeMatch.index + codeMatch[0].length + 80);
     const snippet = combined.slice(windowStart, windowEnd);
@@ -508,7 +652,7 @@ export function extractCoupon(title, plainText) {
     };
   }
 
-  // 2. On-page clippable coupon detection
+  // 2. On-page clippable coupon detection (check detailed body text first for exact savings)
   const clipRe =
     /clip(?:'|’)?\s+(?:the\s+)?(?:[\w$-]+\s+){0,4}coupon|on-page\s+coupon|w\/\s*coupon|with\s+coupon|\b\d+%\s*off\s*coupon|\$\d+(?:\.\d{2})?\s*off\s*(?:when you\s*)?(?:'?clip'?\s*(?:the\s*)?)?coupon/i;
 
@@ -554,7 +698,6 @@ export function cleanQueryForAmazon(title) {
     .replace(/\s+/g, ' ')
     .trim();
 
-  // Keep query focused so Amazon search hits the exact model
   const words = q.split(' ').slice(0, 9);
   return words.join(' ').trim();
 }
@@ -581,17 +724,27 @@ export function detectBrand(title) {
 
 export function detectCategory(title) {
   const lower = title.toLowerCase();
-  if (/soundbar|sound\s*bar|tv\s+speaker|subwoofer/.test(lower)) {
-    return { slug: 'barra', label: 'Barra de Sonido' };
+
+  if (/car\s+speaker|coaxial|marine\b|boat\s+speaker|\b6x9\b|6\.5".*car|component\s+speaker|car\s+audio|car\s+subwoofer/.test(lower)) {
+    return { slug: 'auto', label: 'Auto / Marino' };
   }
-  if (/echo\s+(?:dot|pop|studio|show|spot)|homepod|smart\s+speaker|alexa/.test(lower)) {
-    return { slug: 'inteligente', label: 'Inteligente / Alexa' };
+  if (/\bsubwoofer\b/.test(lower) && !/soundbar|sound\s*bar|2\.1\s+computer|computer\s+speaker/.test(lower)) {
+    return { slug: 'subwoofer', label: 'Subwoofers' };
   }
-  if (/studio\s+monitor|bookshelf|computer\s+speaker|pc\s+speaker|desktop\s+speaker/.test(lower)) {
+  if (/soundbar|sound\s*bar|tv\s+speaker|theater\s+bar/.test(lower)) {
+    return { slug: 'barra', label: 'Barras de Sonido' };
+  }
+  if (/bookshelf|floorstanding|tower\s+speaker|center\s+channel|horn-loaded|passive\s+speaker|home\s+theater|stereo\s+system|surround\s+speaker/.test(lower)) {
+    return { slug: 'hifi', label: 'Hi-Fi / Bookshelf' };
+  }
+  if (/studio\s+monitor|computer\s+(?:hi-?fi\s+)?(?:stereo\s+)?speaker|pc\s+speaker|desktop\s+speaker|promedia|\bpebble\b/.test(lower)) {
     return { slug: 'escritorio', label: 'Estudio / PC' };
   }
-  if (/karaoke|partybox|party\s+speaker|boombox/.test(lower)) {
-    return { slug: 'fiesta', label: 'Fiesta / Karaoke' };
+  if (/echo\s+(?:dot|pop|studio|show|spot)|homepod|\bsonos\b|smart\s+speaker|alexa|wi-fi\s+speaker/.test(lower)) {
+    return { slug: 'inteligente', label: 'Inteligente / Wi-Fi' };
+  }
+  if (/karaoke|partybox|party\s+speaker|boombox|pa\s+system|outdoor\s+speaker|patio\s+speaker|rock\s+speaker|megaphone/.test(lower)) {
+    return { slug: 'fiesta', label: 'Fiesta / Exterior' };
   }
   return { slug: 'portatil', label: 'Bluetooth Portátil' };
 }
@@ -626,7 +779,11 @@ function normalizeItem(item, feed) {
   if (!isSpeakerTitle(item.title)) return null;
 
   const plainText = htmlToText(`${item.descriptionRaw || ''} ${item.contentRaw || ''}`);
-  const { price, originalPrice, discountPct } = extractPrices(item, plainText, feed.provider);
+  const { price, originalPrice, discountPct, savingsUsd } = extractPrices(
+    item,
+    plainText,
+    feed.provider
+  );
   if (price === null) return null;
 
   const asin = extractAsin(rawBlob);
@@ -644,12 +801,16 @@ function normalizeItem(item, feed) {
   const image = extractImage(item, rawBlob);
   const publishedAt = parseIsoDate(item.pubDate);
 
-  // Brief snippet without noisy markup
   const snippet = plainText
     .replace(/Thumb Score:\s*[-+]?\d+/i, '')
     .replace(/\s+/g, ' ')
     .trim()
     .slice(0, 170);
+
+  const waterproof =
+    /waterproof|ipx\d|ip6\d|ip5\d|shower|marine|weatherproof|splashproof/i.test(
+      `${item.title} ${snippet}`
+    );
 
   return {
     id: asin ? `amz-${asin}` : stableId(feed.provider, item.link || item.title),
@@ -662,6 +823,7 @@ function normalizeItem(item, feed) {
     price,
     originalPrice,
     discountPct,
+    savingsUsd,
     currency: 'USD',
     amazonUrl,
     dealUrl: item.link,
@@ -670,6 +832,7 @@ function normalizeItem(item, feed) {
     coupon,
     freeShipping: /free\s+shipping/i.test(`${item.title} ${plainText}`),
     prime: /\bprime\b/i.test(`${item.title} ${plainText}`),
+    waterproof,
     snippet,
     publishedAt,
     sources: [feed.provider === 'dealnews' ? 'DealNews' : 'Slickdeals'],
@@ -702,6 +865,7 @@ function mergeTwoDeals(existing, incoming) {
     [existing.originalPrice, incoming.originalPrice]
       .filter((v) => typeof v === 'number' && v > winnerPrice)
       .sort((a, b) => b - a)[0] || null;
+  const savingsUsd = bestOriginal ? Math.round((bestOriginal - winnerPrice) * 100) / 100 : 0;
   const discountPct = bestOriginal
     ? Math.round(((bestOriginal - winnerPrice) / bestOriginal) * 100)
     : null;
@@ -734,15 +898,17 @@ function mergeTwoDeals(existing, incoming) {
     price: winnerPrice,
     originalPrice: bestOriginal,
     discountPct,
+    savingsUsd,
     amazonUrl,
     dealUrl: preferIncomingPrice ? incoming.dealUrl : existing.dealUrl,
     image: pickHigherResImage(existing.image, incoming.image),
     coupon: bestCoupon,
-    freeShipping: existing.freeShipping || incoming.freeShipping,
-    prime: existing.prime || incoming.prime,
+    freeShipping: Boolean(existing.freeShipping || incoming.freeShipping),
+    prime: Boolean(existing.prime || incoming.prime),
+    waterproof: Boolean(existing.waterproof || incoming.waterproof),
     publishedAt,
     sources,
-    curatorPick: existing.curatorPick || incoming.curatorPick,
+    curatorPick: Boolean(existing.curatorPick || incoming.curatorPick),
     title:
       existing.title.length >= incoming.title.length && existing.title.length <= 120
         ? existing.title
@@ -767,23 +933,39 @@ export function mergeDeals(primaryDeals = [], secondaryDeals = []) {
   const byAsin = new Map();
   const nonAsinList = [];
 
-  // Pass 1: deduplicate by ASIN
   for (const deal of combined) {
-    if (deal.asin) {
-      const key = deal.asin.toUpperCase();
+    // Backfill rich filter fields if merging older cached snapshots
+    const normalized = {
+      ...deal,
+      waterproof:
+        typeof deal.waterproof === 'boolean'
+          ? deal.waterproof
+          : /waterproof|ipx\d|ip6\d|ip5\d|shower|marine|weatherproof|splashproof/i.test(
+              `${deal.title} ${deal.snippet || ''}`
+            ),
+      savingsUsd:
+        typeof deal.savingsUsd === 'number'
+          ? deal.savingsUsd
+          : deal.originalPrice && deal.originalPrice > deal.price
+            ? Math.round((deal.originalPrice - deal.price) * 100) / 100
+            : 0,
+      sources: [...(deal.sources || [])],
+    };
+
+    if (normalized.asin) {
+      const key = normalized.asin.toUpperCase();
       if (byAsin.has(key)) {
-        byAsin.set(key, mergeTwoDeals(byAsin.get(key), deal));
+        byAsin.set(key, mergeTwoDeals(byAsin.get(key), normalized));
       } else {
-        byAsin.set(key, { ...deal, sources: [...(deal.sources || [])] });
+        byAsin.set(key, normalized);
       }
     } else {
-      nonAsinList.push({ ...deal, sources: [...(deal.sources || [])] });
+      nonAsinList.push(normalized);
     }
   }
 
   const result = [...byAsin.values()];
 
-  // Pass 2: merge fuzzy model duplicates when price is within 20%
   for (const candidate of nonAsinList) {
     const cKey = makeModelKey(candidate);
     let matchedIdx = -1;
@@ -791,7 +973,9 @@ export function mergeDeals(primaryDeals = [], secondaryDeals = []) {
       matchedIdx = result.findIndex((existing) => {
         const eKey = makeModelKey(existing);
         if (eKey !== cKey) return false;
-        const ratio = Math.abs(existing.price - candidate.price) / Math.max(existing.price, candidate.price);
+        const ratio =
+          Math.abs(existing.price - candidate.price) /
+          Math.max(existing.price, candidate.price);
         return ratio <= 0.2;
       });
     }
@@ -873,13 +1057,11 @@ function delay(ms) {
 }
 
 export async function fetchLiveDeals({ timeoutMs = 8000 } = {}) {
-  // Fetch Slickdeals feeds concurrently
   const sdPromise = Promise.all(SLICKDEALS_FEEDS.map((feed) => fetchSingleFeed(feed, timeoutMs)));
 
-  // Fetch DealNews feeds sequentially with a 400ms gap to prevent HTTP 429
   const dnResults = [];
   for (let i = 0; i < DEALNEWS_FEEDS.length; i += 1) {
-    if (i > 0) await delay(400);
+    if (i > 0) await delay(350);
     dnResults.push(await fetchSingleFeed(DEALNEWS_FEEDS[i], timeoutMs));
   }
 
@@ -893,18 +1075,77 @@ export async function fetchLiveDeals({ timeoutMs = 8000 } = {}) {
   return buildPayload(deals, sources);
 }
 
+/**
+ * Live on-demand Amazon speaker search against Slickdeals RSS feeds.
+ */
+export async function searchLiveSpeakerDeals(rawQuery, { timeoutMs = 7000 } = {}) {
+  const query = String(rawQuery || '').replace(/[^\w\s-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+  if (query.length < 2) {
+    return { query, updatedAt: new Date().toISOString(), deals: [], sources: [] };
+  }
+
+  const feeds = [
+    {
+      id: 'live_search_title',
+      label: `Búsqueda: ${query}`,
+      provider: 'slickdeals',
+      url: `https://slickdeals.net/newsearch.php?rss=1&q=${encodeURIComponent(query)}&searcharea=deals&searchin=title&isUserSearch=1`,
+    },
+    {
+      id: 'live_search_amazon',
+      label: `Búsqueda Amazon: ${query}`,
+      provider: 'slickdeals',
+      url: `https://slickdeals.net/newsearch.php?rss=1&q=${encodeURIComponent(`${query} amazon`)}&searcharea=deals&searchin=first&isUserSearch=1`,
+    },
+  ];
+
+  const results = await Promise.all(feeds.map((feed) => fetchSingleFeed(feed, timeoutMs)));
+  const rawDeals = results.flatMap((r) => r.deals).map((d) => ({ ...d, liveSearch: true }));
+  const deals = mergeDeals(rawDeals, []);
+  const sources = results.map((r) => r.source);
+
+  return {
+    query,
+    updatedAt: new Date().toISOString(),
+    totalDeals: deals.length,
+    deals,
+    sources,
+  };
+}
+
 export function buildPayload(deals, sources = []) {
   const sorted = sortDeals(deals);
   const couponDeals = sorted.filter((d) => d.coupon && d.coupon.hasCoupon).length;
+  const couponCodeCount = sorted.filter((d) => d.coupon && d.coupon.type === 'code').length;
+  const couponClipCount = sorted.filter((d) => d.coupon && d.coupon.type === 'clip').length;
   const directAsinDeals = sorted.filter((d) => d.hasDirectAsin).length;
-  const cheapestPrice = sorted.length ? sorted[0].price : null;
+  const minPrice = sorted.length ? sorted[0].price : null;
+  const maxPrice = sorted.length ? sorted[sorted.length - 1].price : null;
+
+  const byCategory = {};
+  for (const cat of CATEGORIES) byCategory[cat.slug] = 0;
+  const byBrand = {};
+
+  for (const d of sorted) {
+    byCategory[d.category] = (byCategory[d.category] || 0) + 1;
+    const brandName = d.brand || 'Otra marca';
+    byBrand[brandName] = (byBrand[brandName] || 0) + 1;
+  }
 
   return {
     updatedAt: new Date().toISOString(),
     totalDeals: sorted.length,
     couponDeals,
     directAsinDeals,
-    cheapestPrice,
+    cheapestPrice: minPrice,
+    stats: {
+      minPrice,
+      maxPrice,
+      byCategory,
+      byBrand,
+      couponCodeCount,
+      couponClipCount,
+    },
     sources,
     deals: sorted,
   };

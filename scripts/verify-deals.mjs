@@ -12,10 +12,11 @@ async function main() {
   const data = JSON.parse(raw);
 
   assert.ok(Array.isArray(data.deals), 'deals debe ser un arreglo');
-  assert.ok(data.deals.length >= 10, `Se esperaban >= 10 parlantes, se obtuvieron ${data.deals.length}`);
+  assert.ok(data.deals.length >= 40, `Se esperaban >= 40 parlantes, se obtuvieron ${data.deals.length}`);
 
   let directAsinCount = 0;
   let couponCount = 0;
+  const categoriesSeen = new Set();
 
   for (let i = 0; i < data.deals.length; i += 1) {
     const deal = data.deals[i];
@@ -29,6 +30,14 @@ async function main() {
     assert.ok(
       typeof deal.dealUrl === 'string' && deal.dealUrl.startsWith('https://'),
       `deal[${i}] dealUrl inválida: ${deal.dealUrl}`
+    );
+    assert.ok(
+      typeof deal.waterproof === 'boolean',
+      `deal[${i}] campo waterproof debe ser booleano`
+    );
+    assert.ok(
+      typeof deal.savingsUsd === 'number' && deal.savingsUsd >= 0,
+      `deal[${i}] campo savingsUsd inválido: ${deal.savingsUsd}`
     );
 
     if (i > 0) {
@@ -58,15 +67,20 @@ async function main() {
       );
     }
 
+    categoriesSeen.add(deal.category);
     if (deal.hasDirectAsin) directAsinCount += 1;
     if (deal.coupon?.hasCoupon) couponCount += 1;
   }
 
+  assert.ok(
+    categoriesSeen.size >= 5,
+    `Se esperaban >= 5 categorías distintas, se obtuvieron ${categoriesSeen.size}: ${[...categoriesSeen].join(', ')}`
+  );
   assert.ok(directAsinCount >= 1, 'Se esperaba al menos 1 oferta con ASIN directo de Amazon');
   assert.ok(couponCount >= 1, 'Se esperaba al menos 1 oferta con cupón activo');
 
   console.log(
-    `VERIFICADO OK: ${data.deals.length} parlantes | ${directAsinCount} ASIN directos | ${couponCount} cupones | Rango: $${data.deals[0].price.toFixed(2)} - $${data.deals[data.deals.length - 1].price.toFixed(2)}`
+    `VERIFICADO OK: ${data.deals.length} parlantes | ${categoriesSeen.size} categorías (${[...categoriesSeen].join(', ')}) | ${directAsinCount} ASIN directos | ${couponCount} cupones | Rango: $${data.deals[0].price.toFixed(2)} - $${data.deals[data.deals.length - 1].price.toFixed(2)}`
   );
 }
 

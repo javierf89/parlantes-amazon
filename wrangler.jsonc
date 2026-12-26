@@ -14,7 +14,7 @@
     }
   ],
   "triggers": {
-    "crons": ["0 */2 * * *"]
+    "crons": ["*/15 * * * *"]
   },
   "vars": {
     "GITHUB_SNAPSHOT_URL": "https://raw.githubusercontent.com/javierf89/parlantes-amazon/main/public/data/deals.json"
