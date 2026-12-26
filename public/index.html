@@ -154,6 +154,12 @@
           <button type="button" class="chip is-active" data-category="all" id="cat-all">Todos</button>
         </div>
 
+        <!-- Row 2b: Popular Brands Quick Filter Bar -->
+        <div class="brand-chips-row" id="brand-chips-row" aria-label="Marcas populares de parlantes">
+          <span class="group-label">Marcas:</span>
+          <div class="chip-group" id="brand-chips"></div>
+        </div>
+
         <!-- Row 3: Full Advanced Filters Panel -->
         <div class="advanced-filters-panel" id="advanced-filters-panel">
           <div class="adv-grid">
@@ -197,6 +203,7 @@
 
           <div class="attr-row">
             <span class="group-label">Atributos:</span>
+            <button type="button" class="attr-chip" id="attr-known-brand" data-attr="knownBrand" aria-pressed="false">Solo marcas reconocidas</button>
             <button type="button" class="attr-chip" id="attr-asin" data-attr="directAsin" aria-pressed="false">Link directo ASIN</button>
             <button type="button" class="attr-chip" id="attr-shipping" data-attr="freeShipping" aria-pressed="false">Envío gratis US</button>
             <button type="button" class="attr-chip" id="attr-prime" data-attr="prime" aria-pressed="false">Prime</button>
@@ -306,6 +313,27 @@
                   <option value="all">Todos los parlantes</option>
                 </select>
               </div>
+            </div>
+
+            <div class="field">
+              <label for="builder-brand">Marca (opcional)</label>
+              <select id="builder-brand">
+                <option value="">Todas las marcas</option>
+                <option value="JBL">JBL</option>
+                <option value="Tribit">Tribit</option>
+                <option value="Soundcore">Soundcore (Anker)</option>
+                <option value="Bose">Bose</option>
+                <option value="Sony">Sony</option>
+                <option value="Marshall">Marshall</option>
+                <option value="Ultimate Ears">Ultimate Ears</option>
+                <option value="W-King">W-King</option>
+                <option value="Klipsch">Klipsch</option>
+                <option value="Edifier">Edifier</option>
+                <option value="Sonos">Sonos</option>
+                <option value="LG">LG</option>
+                <option value="Tronsmart">Tronsmart</option>
+                <option value="EarFun">EarFun</option>
+              </select>
             </div>
 
             <div class="form-row-2">

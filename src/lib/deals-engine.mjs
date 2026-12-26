@@ -96,6 +96,60 @@ export const SLICKDEALS_FEEDS = [
     provider: 'slickdeals',
     url: 'https://slickdeals.net/newsearch.php?rss=1&q=bluetooth+speaker+coupon&searcharea=deals&searchin=first&isUserSearch=1',
   },
+  {
+    id: 'slickdeals_jbl',
+    label: 'Slickdeals JBL',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=jbl+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_soundcore',
+    label: 'Slickdeals Soundcore',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=soundcore+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_tribit',
+    label: 'Slickdeals Tribit',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=tribit&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_sony',
+    label: 'Slickdeals Sony',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=sony+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_marshall',
+    label: 'Slickdeals Marshall',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=marshall+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_ue',
+    label: 'Slickdeals Ultimate Ears',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=ultimate+ears&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_wking',
+    label: 'Slickdeals W-King',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=w-king&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_tronsmart',
+    label: 'Slickdeals Tronsmart',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=tronsmart&searcharea=deals&searchin=title&isUserSearch=1',
+  },
+  {
+    id: 'slickdeals_earfun',
+    label: 'Slickdeals EarFun',
+    provider: 'slickdeals',
+    url: 'https://slickdeals.net/newsearch.php?rss=1&q=earfun+speaker&searcharea=deals&searchin=title&isUserSearch=1',
+  },
 ];
 
 export const DEALNEWS_FEEDS = [
@@ -118,6 +172,8 @@ export const DEALNEWS_FEEDS = [
     url: 'https://www.dealnews.com/s313/Amazon/c148/Electronics/Audio-Components/Home-Theater-Systems/?rss=1',
   },
 ];
+
+export const MAX_DEAL_AGE_MS = 120 * 24 * 60 * 60 * 1000; // 120 días
 
 export const INCLUDE_SPEAKER_KEYWORDS = [
   'speaker',
@@ -147,6 +203,8 @@ export const INCLUDE_SPEAKER_KEYWORDS = [
   'xboom',
   'megaboom',
   'wonderboom',
+  'epicboom',
+  'miniroll',
   'ult field',
   'jbl flip',
   'jbl charge',
@@ -154,7 +212,20 @@ export const INCLUDE_SPEAKER_KEYWORDS = [
   'jbl go',
   'jbl extreme',
   'jbl xtreme',
+  'tribit',
+  'stormbox',
+  'xsound',
+  'pocket go',
+  'tronsmart',
+  'earfun',
+  'uboom',
+  'w-king',
   'marshall',
+  'emberton',
+  'acton',
+  'woburn',
+  'kilburn',
+  'stanmore',
   'karaoke machine',
   'bose tv',
   'klipsch',
@@ -267,11 +338,11 @@ const KNOWN_BRANDS = [
   { name: 'Apple HomePod', patterns: [/\bhomepod\b/i] },
   { name: 'JBL', patterns: [/\bjbl\b/i] },
   { name: 'Bose', patterns: [/\bbose\b/i] },
-  { name: 'Anker / Soundcore', patterns: [/\bsoundcore\b/i, /\banker\b/i] },
+  { name: 'Soundcore (Anker)', patterns: [/\bsoundcore\b/i, /\banker\b/i] },
   { name: 'Sony', patterns: [/\bsony\b/i] },
   { name: 'LG', patterns: [/\blg\b/i, /\bxboom\b/i] },
   { name: 'Samsung', patterns: [/\bsamsung\b/i] },
-  { name: 'Marshall', patterns: [/\bmarshall\b/i] },
+  { name: 'Marshall', patterns: [/\bmarshall\b/i, /\bemberton\b/i, /\bacton\b/i, /\bwoburn\b/i, /\bkilburn\b/i, /\bstanmore\b/i] },
   { name: 'Edifier', patterns: [/\bedifier\b/i] },
   { name: 'Klipsch', patterns: [/\bklipsch\b/i] },
   { name: 'Ultimea', patterns: [/\bultimea\b/i] },
@@ -293,8 +364,10 @@ const KNOWN_BRANDS = [
   { name: 'Audioengine', patterns: [/\baudioengine\b/i] },
   { name: 'Philips', patterns: [/\bphilips\b/i] },
   { name: 'ION', patterns: [/\bion\s+audio\b/i, /\bion\b/i] },
-  { name: 'Ultimate Ears', patterns: [/\bultimate\s+ears\b/i, /\bmegaboom\b/i, /\bwonderboom\b/i] },
+  { name: 'Ultimate Ears', patterns: [/\bultimate\s+ears\b/i, /\bmegaboom\b/i, /\bwonderboom\b/i, /\bepicboom\b/i, /\bminiroll\b/i] },
   { name: 'W-King', patterns: [/\bw-?king\b/i] },
+  { name: 'Tronsmart', patterns: [/\btronsmart\b/i] },
+  { name: 'EarFun', patterns: [/\bearfun\b/i, /\buboom\b/i] },
   { name: 'Roku', patterns: [/\broku\b/i] },
   { name: 'Bang & Olufsen', patterns: [/\bbang\s*&\s*olufsen\b/i, /\bbeosound\b/i] },
   { name: 'Sennheiser', patterns: [/\bsennheiser\b/i] },
@@ -304,7 +377,7 @@ const KNOWN_BRANDS = [
   { name: 'Dayton Audio', patterns: [/\bdayton\s+audio\b/i] },
   { name: 'Pyle', patterns: [/\bpyle\b/i] },
   { name: 'PWBSLAI', patterns: [/\bpwbslai\b/i] },
-  { name: 'Tribit', patterns: [/\btribit\b/i] },
+  { name: 'Tribit', patterns: [/\btribit\b/i, /\bstormbox\b/i, /\bxsound\b/i] },
   { name: 'Tozo', patterns: [/\btozo\b/i] },
   { name: 'DeWalt', patterns: [/\bdewalt\b/i] },
   { name: 'Hisense', patterns: [/\bhisense\b/i] },
@@ -801,6 +874,11 @@ function normalizeItem(item, feed) {
   const image = extractImage(item, rawBlob);
   const publishedAt = parseIsoDate(item.pubDate);
 
+  const pubMs = Date.parse(publishedAt);
+  if (Number.isFinite(pubMs) && Date.now() - pubMs > MAX_DEAL_AGE_MS) {
+    return null;
+  }
+
   const snippet = plainText
     .replace(/Thumb Score:\s*[-+]?\d+/i, '')
     .replace(/\s+/g, ' ')
@@ -818,6 +896,7 @@ function normalizeItem(item, feed) {
     hasDirectAsin: Boolean(asin),
     title: cleanDisplayTitle(item.title),
     brand,
+    isKnownBrand: brand !== 'Otra marca',
     category: category.slug,
     categoryLabel: category.label,
     price,
@@ -891,10 +970,17 @@ function mergeTwoDeals(existing, incoming) {
       ? incoming.publishedAt
       : existing.publishedAt;
 
+  const brand =
+    existing.brand && existing.brand !== 'Otra marca'
+      ? existing.brand
+      : incoming.brand || 'Otra marca';
+
   return {
     ...existing,
     asin,
     hasDirectAsin: Boolean(asin),
+    brand,
+    isKnownBrand: brand !== 'Otra marca',
     price: winnerPrice,
     originalPrice: bestOriginal,
     discountPct,
@@ -934,9 +1020,19 @@ export function mergeDeals(primaryDeals = [], secondaryDeals = []) {
   const nonAsinList = [];
 
   for (const deal of combined) {
-    // Backfill rich filter fields if merging older cached snapshots
+    // Re-normalize legacy Anker / Soundcore brand label & backfill rich filter fields
+    const normalizedBrand =
+      deal.brand === 'Anker / Soundcore'
+        ? 'Soundcore (Anker)'
+        : deal.brand || detectBrand(deal.title);
+
     const normalized = {
       ...deal,
+      brand: normalizedBrand,
+      isKnownBrand:
+        typeof deal.isKnownBrand === 'boolean'
+          ? normalizedBrand !== 'Otra marca'
+          : normalizedBrand !== 'Otra marca',
       waterproof:
         typeof deal.waterproof === 'boolean'
           ? deal.waterproof
@@ -1056,8 +1152,18 @@ function delay(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+async function fetchInBatches(feeds, batchSize, timeoutMs) {
+  const results = [];
+  for (let i = 0; i < feeds.length; i += batchSize) {
+    const batch = feeds.slice(i, i + batchSize);
+    const batchResults = await Promise.all(batch.map((feed) => fetchSingleFeed(feed, timeoutMs)));
+    results.push(...batchResults);
+  }
+  return results;
+}
+
 export async function fetchLiveDeals({ timeoutMs = 8000 } = {}) {
-  const sdPromise = Promise.all(SLICKDEALS_FEEDS.map((feed) => fetchSingleFeed(feed, timeoutMs)));
+  const sdPromise = fetchInBatches(SLICKDEALS_FEEDS, 8, timeoutMs);
 
   const dnResults = [];
   for (let i = 0; i < DEALNEWS_FEEDS.length; i += 1) {

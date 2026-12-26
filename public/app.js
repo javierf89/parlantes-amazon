@@ -88,6 +88,23 @@ const MARKET_CONFIG = {
   },
 };
 
+const PRIORITY_BRANDS = [
+  'JBL',
+  'Soundcore (Anker)',
+  'Tribit',
+  'Bose',
+  'Sony',
+  'Marshall',
+  'Ultimate Ears',
+  'W-King',
+  'Klipsch',
+  'Sonos',
+  'Edifier',
+  'LG',
+  'Tronsmart',
+  'EarFun',
+];
+
 const state = {
   deals: [],
   previousDealPrices: new Map(), // id -> price
@@ -108,6 +125,7 @@ const state = {
   maxPrice: '',
   minDiscount: 0,
   attrs: {
+    knownBrand: false,
     directAsin: false,
     freeShipping: false,
     prime: false,
@@ -152,6 +170,7 @@ const els = {
   advancedFiltersLabel: document.getElementById('advanced-filters-label'),
   advancedFiltersPanel: document.getElementById('advanced-filters-panel'),
   categoryChips: document.getElementById('category-chips'),
+  brandChips: document.getElementById('brand-chips'),
   brandSelect: document.getElementById('brand-select'),
   minPriceInput: document.getElementById('min-price-input'),
   maxPriceInput: document.getElementById('max-price-input'),
@@ -170,6 +189,7 @@ const els = {
   toast: document.getElementById('toast'),
   builderMarket: document.getElementById('builder-market'),
   builderCategory: document.getElementById('builder-category'),
+  builderBrand: document.getElementById('builder-brand'),
   builderMinPrice: document.getElementById('builder-min-price'),
   builderMaxPrice: document.getElementById('builder-max-price'),
   builderStars: document.getElementById('builder-stars'),
@@ -321,6 +341,25 @@ function renderCategoryChips() {
   els.categoryChips.innerHTML = allChip + catChips;
 }
 
+function renderBrandChips(counts) {
+  if (!els.brandChips) return;
+
+  const chips = [
+    `<button type="button" class="chip chip-brand ${state.brand === 'all' ? 'is-active' : ''}" data-brand="all" id="brand-chip-all">Todas</button>`,
+  ];
+
+  for (const brand of PRIORITY_BRANDS) {
+    const count = counts[brand] || 0;
+    if (count === 0) continue;
+    const slug = brand.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    chips.push(
+      `<button type="button" class="chip chip-brand ${state.brand === brand ? 'is-active' : ''}" data-brand="${escapeHtml(brand)}" id="brand-chip-${slug}"><span>${escapeHtml(brand)}</span><span class="chip-count">(${count})</span></button>`
+    );
+  }
+
+  els.brandChips.innerHTML = chips.join('');
+}
+
 function renderBrandOptions() {
   const counts = {};
   for (const d of state.deals) {
@@ -344,6 +383,7 @@ function renderBrandOptions() {
   ];
 
   els.brandSelect.innerHTML = options.join('');
+  renderBrandChips(counts);
 }
 
 function renderMetrics() {
@@ -410,6 +450,7 @@ function renderActiveFiltersBar() {
   if (state.minDiscount > 0) {
     pills.push({ key: 'minDiscount', label: `Desc: ${state.minDiscount}%+` });
   }
+  if (state.attrs.knownBrand) pills.push({ key: 'attr:knownBrand', label: 'Solo marcas reconocidas' });
   if (state.attrs.directAsin) pills.push({ key: 'attr:directAsin', label: 'Link directo ASIN' });
   if (state.attrs.freeShipping) pills.push({ key: 'attr:freeShipping', label: 'Envío gratis US' });
   if (state.attrs.prime) pills.push({ key: 'attr:prime', label: 'Prime' });
@@ -448,6 +489,7 @@ function getFilteredDeals() {
 
     if (state.minDiscount > 0 && (deal.discountPct || 0) < state.minDiscount) return false;
 
+    if (state.attrs.knownBrand && deal.brand === 'Otra marca') return false;
     if (state.attrs.directAsin && !deal.hasDirectAsin) return false;
     if (state.attrs.freeShipping && !deal.freeShipping) return false;
     if (state.attrs.prime && !deal.prime) return false;
@@ -658,6 +700,7 @@ function removeSingleFilter(key) {
   } else if (key === 'brand') {
     state.brand = 'all';
     els.brandSelect.value = 'all';
+    renderBrandOptions();
   } else if (key === 'minPrice') {
     state.minPrice = '';
     els.minPriceInput.value = '';
@@ -687,7 +730,13 @@ function resetFilters() {
   state.minPrice = '';
   state.maxPrice = '';
   state.minDiscount = 0;
-  state.attrs = { directAsin: false, freeShipping: false, prime: false, waterproof: false };
+  state.attrs = {
+    knownBrand: false,
+    directAsin: false,
+    freeShipping: false,
+    prime: false,
+    waterproof: false,
+  };
   state.sort = 'price-asc';
 
   els.searchInput.value = '';
@@ -699,6 +748,7 @@ function resetFilters() {
   els.discountSelect.value = '0';
 
   renderCategoryChips();
+  renderBrandOptions();
   syncPriceCeilingChips();
   syncAttrButtons();
   renderDeals();
@@ -729,6 +779,7 @@ async function copyCouponCode(code, button) {
 function updateAmazonBuilder() {
   const marketKey = els.builderMarket.value;
   const catKey = els.builderCategory.value;
+  const selectedBrand = els.builderBrand ? els.builderBrand.value.trim() : '';
   const minUsd = Math.max(0, Number(els.builderMinPrice.value) || 0);
   const maxUsd = Math.max(minUsd + 1, Number(els.builderMaxPrice.value) || 60);
   const stars = els.builderStars.checked;
@@ -736,12 +787,21 @@ function updateAmazonBuilder() {
   const soldByAmz = els.builderSoldAmz.checked;
 
   const market = MARKET_CONFIG[marketKey] || MARKET_CONFIG.US;
-  const keyword = market.keywords[catKey] || market.keywords.portable;
+  let keyword = market.keywords[catKey] || market.keywords.portable;
 
   const params = new URLSearchParams();
+  const rhParts = [];
+
+  if (selectedBrand) {
+    if (marketKey === 'US') {
+      rhParts.push(`p_89:${selectedBrand}`);
+    } else {
+      keyword = `${selectedBrand} ${keyword}`;
+    }
+  }
+
   params.set('k', keyword);
 
-  const rhParts = [];
   if (catKey === 'portable' && market.portableNode) {
     rhParts.push(`n:${market.portableNode}`);
   } else if (catKey === 'outdoor' && market.outdoorNode) {
@@ -1008,8 +1068,20 @@ function bindEvents() {
 
   els.brandSelect.addEventListener('change', (e) => {
     state.brand = e.target.value;
+    renderBrandOptions();
     renderDeals();
   });
+
+  if (els.brandChips) {
+    els.brandChips.addEventListener('click', (e) => {
+      const btn = e.target.closest('.chip');
+      if (!btn) return;
+      state.brand = btn.dataset.brand || 'all';
+      els.brandSelect.value = state.brand;
+      renderBrandOptions();
+      renderDeals();
+    });
+  }
 
   els.minPriceInput.addEventListener('input', (e) => {
     state.minPrice = e.target.value;
@@ -1098,12 +1170,13 @@ function bindEvents() {
   [
     els.builderMarket,
     els.builderCategory,
+    els.builderBrand,
     els.builderMinPrice,
     els.builderMaxPrice,
     els.builderStars,
     els.builderDiscount,
     els.builderSoldAmz,
-  ].forEach((control) => {
+  ].filter(Boolean).forEach((control) => {
     control.addEventListener('change', updateAmazonBuilder);
     control.addEventListener('input', updateAmazonBuilder);
   });

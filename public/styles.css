@@ -624,6 +624,32 @@ body {
   font-size: 12px;
 }
 
+.brand-chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-chips-row .chip-group {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.chip-brand {
+  height: 29px;
+  padding: 0 10px;
+  font-size: 12px;
+  background: var(--surface);
+  border-color: var(--border-strong);
+}
+
+.chip-brand.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+
 /* Advanced Filters Panel */
 .advanced-filters-panel {
   padding: 12px 14px;
