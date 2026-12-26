@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:20:54.422Z",
+  "updatedAt": "2026-12-26T19:21:39.471Z",
   "totalDeals": 118,
   "couponDeals": 15,
   "directAsinDeals": 85,
@@ -60,7 +60,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 938
+      "ms": 831
     },
     {
       "id": "slickdeals_portable",
@@ -69,7 +69,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 931
+      "ms": 861
     },
     {
       "id": "slickdeals_speaker",
@@ -78,7 +78,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 995
+      "ms": 861
     },
     {
       "id": "slickdeals_soundbar",
@@ -87,7 +87,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 900
+      "ms": 954
     },
     {
       "id": "slickdeals_bookshelf",
@@ -96,7 +96,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 824
+      "ms": 795
     },
     {
       "id": "slickdeals_computer",
@@ -105,7 +105,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 607
+      "ms": 596
     },
     {
       "id": "slickdeals_studio",
@@ -114,7 +114,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 682
+      "ms": 814
     },
     {
       "id": "slickdeals_subwoofer",
@@ -123,7 +123,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 975
+      "ms": 1084
     },
     {
       "id": "slickdeals_smart",
@@ -132,7 +132,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 795
+      "ms": 924
     },
     {
       "id": "slickdeals_sonos",
@@ -141,7 +141,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 786
+      "ms": 1102
     },
     {
       "id": "slickdeals_party",
@@ -150,7 +150,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 16,
-      "ms": 613
+      "ms": 607
     },
     {
       "id": "slickdeals_car",
@@ -159,7 +159,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 644
+      "ms": 596
     },
     {
       "id": "slickdeals_coupon",
@@ -168,7 +168,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1001
+      "ms": 973
     },
     {
       "id": "dealnews_portable",
@@ -177,7 +177,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 689
+      "ms": 361
     },
     {
       "id": "dealnews_speakers",
@@ -186,7 +186,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 15,
-      "ms": 338
+      "ms": 430
     },
     {
       "id": "dealnews_hometheater",
@@ -195,7 +195,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 377
+      "ms": 238
     }
   ],
   "deals": [
