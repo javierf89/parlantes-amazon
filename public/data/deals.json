@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T23:24:14.981Z",
-  "totalDeals": 146,
+  "updatedAt": "2026-12-27T04:24:35.858Z",
+  "totalDeals": 147,
   "couponDeals": 14,
   "directAsinDeals": 115,
   "cheapestPrice": 9.99,
@@ -14,13 +14,13 @@
       "subwoofer": 4,
       "escritorio": 20,
       "inteligente": 10,
-      "fiesta": 10,
+      "fiesta": 11,
       "auto": 2
     },
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 25,
+      "Otra marca": 26,
       "Soundcore (Anker)": 8,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1114
+      "ms": 1240
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1078
+      "ms": 1089
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1151
+      "ms": 1027
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 922
+      "ms": 1121
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1185
+      "ms": 1163
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 912
+      "ms": 920
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 884
+      "ms": 1052
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 989
+      "ms": 1111
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 1072
+      "ms": 935
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 947
+      "ms": 994
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 815
+      "ms": 746
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 771
+      "ms": 765
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1087
+      "ms": 933
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1097
+      "ms": 727
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 924
+      "ms": 867
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 926
+      "ms": 709
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 895
+      "ms": 902
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 908
+      "ms": 775
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 859
+      "ms": 955
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 877
+      "ms": 1063
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 729
+      "ms": 499
     },
     {
       "id": "slickdeals_earfun",
@@ -251,16 +251,16 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 591
+      "ms": 399
     },
     {
       "id": "dealnews_portable",
       "label": "DealNews Portátiles",
       "ok": true,
       "status": 200,
-      "itemsParsed": 20,
-      "itemsKept": 20,
-      "ms": 428
+      "itemsParsed": 21,
+      "itemsKept": 21,
+      "ms": 787
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 15,
-      "ms": 253
+      "ms": 480
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 474
+      "ms": 541
     }
   ],
   "deals": [
@@ -4485,6 +4485,41 @@
       "publishedAt": "2026-12-05T17:01:35.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1k7e30l",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Ikarao Shell S1 Karaoke Machine with 10.1-inch Screen",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "fiesta",
+      "categoryLabel": "Fiesta / Exterior",
+      "price": 379.97,
+      "originalPrice": 400,
+      "discountPct": 5,
+      "savingsUsd": 20.03,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Ikarao%20Shell%20S1%20Karaoke%20Machine%20with%2010.1-inch%20Screen&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22541611.html?iref=rss-c837",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ikarao%20Shell%20S1%20Karaoke%20Machine%20with%2010.1-inch%20Screen%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1798340782-draftworks_img_mr89ga5tgilk1fghcla.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Designed for home entertainers who want a standalone setup rather than syncing a phone to a speaker, the built-in 10.1-inch screen displays lyrics directly so you skip th",
+      "publishedAt": "2026-12-27T03:06:33.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
