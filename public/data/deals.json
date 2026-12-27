@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T04:24:35.858Z",
-  "totalDeals": 147,
+  "updatedAt": "2026-12-27T11:36:32.111Z",
+  "totalDeals": 145,
   "couponDeals": 14,
   "directAsinDeals": 115,
   "cheapestPrice": 9.99,
@@ -8,20 +8,20 @@
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 59,
-      "barra": 27,
-      "hifi": 14,
+      "portatil": 58,
+      "barra": 26,
+      "hifi": 15,
       "subwoofer": 4,
       "escritorio": 20,
       "inteligente": 10,
-      "fiesta": 11,
+      "fiesta": 10,
       "auto": 2
     },
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
       "Otra marca": 26,
-      "Soundcore (Anker)": 8,
+      "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
       "JBL": 14,
@@ -30,12 +30,11 @@
       "Amazon Echo": 5,
       "Tribit": 1,
       "Bose": 10,
-      "Sony": 15,
+      "Sony": 14,
       "Ultimea": 4,
-      "Marshall": 12,
+      "Marshall": 11,
       "PreSonus": 3,
       "Pioneer": 1,
-      "DeWalt": 1,
       "Edifier": 4,
       "Beats": 1,
       "Polk Audio": 2,
@@ -62,7 +61,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1240
+      "ms": 962
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +70,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1089
+      "ms": 844
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +79,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1027
+      "ms": 1382
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,8 +87,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1121
+      "itemsKept": 10,
+      "ms": 1330
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +97,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1163
+      "ms": 863
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +106,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 920
+      "ms": 802
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +115,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1052
+      "ms": 992
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +124,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1111
+      "ms": 1031
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +133,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 935
+      "ms": 944
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +142,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 994
+      "ms": 853
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +151,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 746
+      "ms": 793
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +160,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 765
+      "ms": 560
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +169,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 933
+      "ms": 857
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +178,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 727
+      "ms": 822
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +187,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 867
+      "ms": 700
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +196,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 709
+      "ms": 622
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +205,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 902
+      "ms": 988
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +214,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 775
+      "ms": 637
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +223,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 955
+      "ms": 744
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +232,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 1063
+      "ms": 1143
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +241,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 499
+      "ms": 813
     },
     {
       "id": "slickdeals_earfun",
@@ -251,16 +250,16 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 399
+      "ms": 412
     },
     {
       "id": "dealnews_portable",
       "label": "DealNews Portátiles",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 21,
-      "ms": 787
+      "itemsParsed": 20,
+      "itemsKept": 20,
+      "ms": 537
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +268,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 15,
-      "ms": 480
+      "ms": 268
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +277,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 541
+      "ms": 187
     }
   ],
   "deals": [
@@ -738,6 +737,41 @@
       "curatorPick": true
     },
     {
+      "id": "dealnews-52960y",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Soundcore Select 4 Go Bluetooth Shower Speaker",
+      "brand": "Soundcore (Anker)",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 21.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Soundcore%20Select%204%20Go%20Bluetooth%20Shower%20Speaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Soundcore-Select-4-Go-Bluetooth-Shower-Speaker-for-22-free-shipping-w-Prime/22430568.html?iref=rss-c837",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Soundcore%20Select%204%20Go%20Bluetooth%20Shower%20Speaker%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1795600439-product-trimmed.jpg?h=250&w=207",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "waterproof": true,
+      "snippet": "Update: The price has changed to $21.99 since this was originally published. This Soundcore Select 4 Go Bluetooth shower speaker is $20. That's $2 less than when we last ",
+      "publishedAt": "2026-11-25T09:54:04.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "slickdeals-7fxqeg",
       "asin": null,
       "hasDirectAsin": false,
@@ -992,13 +1026,13 @@
       "isKnownBrand": true,
       "category": "portatil",
       "categoryLabel": "Bluetooth Portátil",
-      "price": 34.95,
+      "price": 32,
       "originalPrice": 55,
-      "discountPct": 36,
-      "savingsUsd": 20.05,
+      "discountPct": 42,
+      "savingsUsd": 23,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/s?k=JBL%20Go%205%20Waterproof%20Portable%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/JBL/JBL-Go-4-Ultra-Portable-Bluetooth-Speaker/566642.html?iref=rss-c837",
+      "dealUrl": "https://www.dealnews.com/products/JBL/JBL-Go-4-Bluetooth-Speaker/488199.html?iref=rss-c837",
       "couponSearchUrl": "https://www.amazon.com/s?k=JBL%20Go%205%20Waterproof%20Portable%20Bluetooth%20Speaker%20coupon&i=electronics",
       "image": "https://d.dlnws.com/64599/1796427510-81mk78bfc2l.jpg?h=250&w=250",
       "coupon": {
@@ -1441,6 +1475,41 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0FXN2JWST",
+      "asin": "B0FXN2JWST",
+      "hasDirectAsin": true,
+      "title": "Amazon Echo Dot (Newest Model, 2026 Release) w/ Smart Home Hub",
+      "brand": "Amazon Echo",
+      "isKnownBrand": true,
+      "category": "inteligente",
+      "categoryLabel": "Inteligente / Wi-Fi",
+      "price": 49.99,
+      "originalPrice": 99.99,
+      "discountPct": 50,
+      "savingsUsd": 50,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FXN2JWST",
+      "dealUrl": "https://slickdeals.net/f/20593716-amazon-echo-dot-newest-model-2026-release-w-smart-home-hub-49-99-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Echo%20Dot%20(Newest%20Model%2C%202026%20Release)%20w%2F%20Smart%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/2/7/3/2/8/0/9/4/300x300/23087310.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Amazon has the new Echo Dot (newest model, 2026 release) for $49.99, down from $99.99 (50% off) as a Limited time deal. This is the 2026 Echo Dot with a built-in smart ho",
+      "publishedAt": "2026-12-27T05:49:56.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0D6SX8VLQ",
       "asin": "B0D6SX8VLQ",
       "hasDirectAsin": true,
@@ -1612,6 +1681,41 @@
       "publishedAt": "2026-12-24T20:12:06.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-1mnl9pb",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Sanyun SW208 3-Inch Active Bluetooth Bookshelf Speakers",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "hifi",
+      "categoryLabel": "Hi-Fi / Bookshelf",
+      "price": 59.49,
+      "originalPrice": 69.99,
+      "discountPct": 15,
+      "savingsUsd": 10.5,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Sanyun%20SW208%203-Inch%20Active%20Bluetooth%20Bookshelf%20Speakers&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22523332.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sanyun%20SW208%203-Inch%20Active%20Bluetooth%20Bookshelf%20Speakers%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1782445085-draftworks_img_ologej42sa8f2edjmom.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "These compact powered speakers suit small desks or bedrooms where you want real stereo sound without a receiver or extra amp, since Bluetooth and the built-in amplifier h",
+      "publishedAt": "2026-12-21T02:36:47.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -2387,41 +2491,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-pv33mo",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "DeWalt ToughSound Pro 22W Heavy Duty Magnetic Bluetooth Speaker",
-      "brand": "DeWalt",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 94,
-      "originalPrice": 130.56,
-      "discountPct": 28,
-      "savingsUsd": 36.56,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=DeWalt%20ToughSound%20Pro%2022W%20Heavy%20Duty%20Magnetic%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/De-Walt/De-Walt-Tough-Sound-Pro-22-W-Heavy-Duty-Magnetic-Bluetooth-Speaker/576141.html?iref=rss-c837",
-      "couponSearchUrl": "https://www.amazon.com/s?k=DeWalt%20ToughSound%20Pro%2022W%20Heavy%20Duty%20Magnetic%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1798141307-816izjjg4pl.jpg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "This DeWalt ToughSound Pro Bluetooth speaker is 28% off the regular price at Amazon. The $94 price also matches the lowest new price tracked on Amazon. It has built-in ma",
-      "publishedAt": "2026-12-24T19:41:59.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FKVV8BS9",
       "asin": "B0FKVV8BS9",
       "hasDirectAsin": true,
@@ -3017,7 +3086,7 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-s52o78",
+      "id": "dealnews-15tgihb",
       "asin": null,
       "hasDirectAsin": false,
       "title": "JBL Charge 6 Portable Waterproof Bluetooth Speaker",
@@ -3031,9 +3100,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/s?k=JBL%20Charge%206%20Portable%20Waterproof%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22473023.html?iref=rss-c837",
+      "dealUrl": "https://www.dealnews.com/JBL-Charge-6-Portable-Waterproof-Bluetooth-Speaker-for-140-free-shipping/22462288.html?iref=rss-c837",
       "couponSearchUrl": "https://www.amazon.com/s?k=JBL%20Charge%206%20Portable%20Waterproof%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1796662648-81pm9-klvql.jpg?h=250&w=250",
+      "image": "https://d.dlnws.com/64599/1796303063-8179n0kj2ql.jpg?h=250&w=250",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -3044,8 +3113,8 @@
       "freeShipping": true,
       "prime": false,
       "waterproof": true,
-      "snippet": "Amazon has the JBL Charge 6 Bluetooth speaker at $60 off the regular price. At $140, it also sits $15 below its 90-day average on Amazon. The speaker has an IP68 rating f",
-      "publishedAt": "2026-12-07T16:57:36.000Z",
+      "snippet": "The JBL Charge 6 is $60 off at Amazon, and the $140 price is below its 90-day Amazon average of $156. Battery life runs up to 28 hours, and the speaker is rated IP68 for ",
+      "publishedAt": "2026-12-03T13:04:29.000Z",
       "sources": [
         "DealNews"
       ],
@@ -3154,41 +3223,6 @@
       "publishedAt": "2026-11-29T23:45:32.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1a2b2mw",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Marshall Acton III Bluetooth Speaker",
-      "brand": "Marshall",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 150,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Marshall%20Acton%20III%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Marshall-Acton-III-Bluetooth-Speaker-for-150-free-shipping/22493042.html?iref=rss-c837",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Marshall%20Acton%20III%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1797074650-product-trimmed.jpg?h=159&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "The Marshall Acton III Bluetooth speaker is half price right now at Amazon. That's another $20 drop since Black Friday and the lowest price we've ever seen for this speak",
-      "publishedAt": "2026-12-12T11:24:19.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -3784,41 +3818,6 @@
       "publishedAt": "2026-12-06T23:36:37.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-14ncwz",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Sony 2.1-Channel Soundbar w/ Wireless Subwoofer",
-      "brand": "Sony",
-      "isKnownBrand": true,
-      "category": "barra",
-      "categoryLabel": "Barras de Sonido",
-      "price": 198,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Sony%202.1-Channel%20Soundbar%20w%2F%20Wireless%20Subwoofer&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/Sony-Electronics/Sony-2-1-Channel-Soundbar-w-Wireless-Subwoofer/334364.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%202.1-Channel%20Soundbar%20w%2F%20Wireless%20Subwoofer%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1701651730-dn-image-7475588.jpg?h=138&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "At Amazon, this Sony HT-S400 soundbar is $102 off, and the $198 price is below its 90-day Amazon average of $257. The wireless subwoofer uses a 6.3\" speaker unit, and Blu",
-      "publishedAt": "2026-11-26T16:27:30.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4450,76 +4449,6 @@
       "publishedAt": "2026-11-28T13:07:51.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0CDWWS127",
-      "asin": "B0CDWWS127",
-      "hasDirectAsin": true,
-      "title": "Amazon Echo Show 21 (21\" Full HD Smart Display w/ Fire TV, Newest Model)",
-      "brand": "Amazon Echo",
-      "isKnownBrand": true,
-      "category": "inteligente",
-      "categoryLabel": "Inteligente / Wi-Fi",
-      "price": 349.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CDWWS127",
-      "dealUrl": "https://slickdeals.net/f/20481750-amazon-echo-show-21-21-full-hd-smart-display-w-fire-tv-newest-model-349-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Echo%20Show%2021%20(21%22%20Full%20HD%20Smart%20Display%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/3/6/0/4/2/3/2/7/300x300/22797744.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "waterproof": false,
-      "snippet": "$349.99 at Amazon, shipped and sold by Amazon. Free shipping. *Amazon Echo Show 21 (21\" Full HD smart display, newest model)* - Built-in Fire TV: Prime Video, Netflix, Yo",
-      "publishedAt": "2026-12-05T17:01:35.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-1k7e30l",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Ikarao Shell S1 Karaoke Machine with 10.1-inch Screen",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "fiesta",
-      "categoryLabel": "Fiesta / Exterior",
-      "price": 379.97,
-      "originalPrice": 400,
-      "discountPct": 5,
-      "savingsUsd": 20.03,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Ikarao%20Shell%20S1%20Karaoke%20Machine%20with%2010.1-inch%20Screen&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22541611.html?iref=rss-c837",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Ikarao%20Shell%20S1%20Karaoke%20Machine%20with%2010.1-inch%20Screen%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1798340782-draftworks_img_mr89ga5tgilk1fghcla.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Designed for home entertainers who want a standalone setup rather than syncing a phone to a speaker, the built-in 10.1-inch screen displays lyrics directly so you skip th",
-      "publishedAt": "2026-12-27T03:06:33.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
