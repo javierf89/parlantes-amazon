@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-27T17:47:32.884Z",
-  "totalDeals": 145,
+  "updatedAt": "2026-12-27T21:53:24.858Z",
+  "totalDeals": 144,
   "couponDeals": 14,
-  "directAsinDeals": 116,
+  "directAsinDeals": 115,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 57,
+      "portatil": 58,
       "barra": 26,
-      "hifi": 14,
-      "subwoofer": 4,
+      "hifi": 13,
+      "subwoofer": 3,
       "escritorio": 21,
       "inteligente": 11,
       "fiesta": 10,
@@ -37,7 +37,7 @@
       "Pioneer": 1,
       "Edifier": 4,
       "Beats": 1,
-      "Polk Audio": 2,
+      "Polk Audio": 1,
       "Onkyo": 1,
       "Creative": 1,
       "KRK": 1,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1025
+      "ms": 847
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 917
+      "ms": 838
     },
     {
       "id": "slickdeals_speaker",
@@ -79,8 +79,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 936
+      "itemsKept": 11,
+      "ms": 776
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 883
+      "ms": 856
     },
     {
       "id": "slickdeals_bookshelf",
@@ -97,8 +97,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 795
+      "itemsKept": 10,
+      "ms": 724
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 650
+      "ms": 681
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 785
+      "ms": 742
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 928
+      "ms": 780
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 870
+      "ms": 730
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 755
+      "ms": 659
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 603
+      "ms": 437
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 533
+      "ms": 502
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 840
+      "itemsKept": 8,
+      "ms": 744
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 834
+      "ms": 796
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 803
+      "ms": 613
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 587
+      "ms": 530
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 623
+      "ms": 551
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 528
+      "ms": 517
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 742
+      "ms": 755
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 821
+      "ms": 736
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 629
+      "ms": 494
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 353
+      "ms": 263
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 634
+      "ms": 726
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 170
+      "ms": 499
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 171
+      "ms": 757
     }
   ],
   "deals": [
@@ -2667,41 +2667,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B002RJLHB8",
-      "asin": "B002RJLHB8",
-      "hasDirectAsin": true,
-      "title": "Polk Audio T15 Bookshelf Speakers, Pair, Black",
-      "brand": "Polk Audio",
-      "isKnownBrand": true,
-      "category": "hifi",
-      "categoryLabel": "Hi-Fi / Bookshelf",
-      "price": 112,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B002RJLHB8",
-      "dealUrl": "https://slickdeals.net/f/20319711-112-00-polk-audio-t15-bookshelf-speakers-pair-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Polk%20Audio%20T15%20Bookshelf%20Speakers%2C%20Pair%2C%20Black%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/22377489.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon.com [amazon.com] has *Polk Audio T15 Home Theater and Stereo Bookshelf Speakers – Deep Bass Response, Dolby and DTS Surround, Wall-Mountable, Pair, Black* on sale ",
-      "publishedAt": "2026-11-16T14:46:03.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B01G4EDVLA",
       "asin": "B01G4EDVLA",
       "hasDirectAsin": true,
@@ -4699,41 +4664,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0C74JTZDP",
-      "asin": "B0C74JTZDP",
-      "hasDirectAsin": true,
-      "title": "JBL Professional GSB8 TN Waterproof, 8\" In-Ground, Landscape, Outdoor, Garden, Omnidirectional Subwoofer, Tan, 1 Speaker",
-      "brand": "JBL",
-      "isKnownBrand": true,
-      "category": "subwoofer",
-      "categoryLabel": "Subwoofers",
-      "price": 409.95,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0C74JTZDP",
-      "dealUrl": "https://slickdeals.net/f/20436726-jbl-professional-gsb8-tn-waterproof-8-in-ground-landscape-outdoor-garden-omnidirectional-subwoofer-tan-1-speaker-409-95?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=JBL%20Professional%20GSB8%20TN%20Waterproof%2C%208%22%20In-Ground%2C%20Landscape%2C%20Outdoor%2C%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22683288.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": true,
-      "snippet": "JBL Professional GSB8 TN Waterproof, 8\" In-Ground, Landscape, Outdoor, Garden, Omnidirectional Subwoofer, Tan, 1 Speaker [amazon.com] $409.95 JBL Professional GSB8 TN Wat",
-      "publishedAt": "2026-11-29T21:45:09.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B09K4VGR57",
       "asin": "B09K4VGR57",
       "hasDirectAsin": true,
@@ -4973,6 +4903,41 @@
       "waterproof": false,
       "snippet": "Amazon [amazon.com] has *Bose Smart Ultra Dolby Atmos Soundbar (Black)* for *$549.00*. *Shipping is free* w/ Prime or on $35+ orders. That's a better price than a compara",
       "publishedAt": "2026-12-25T07:53:32.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B07SC7VWSH",
+      "asin": "B07SC7VWSH",
+      "hasDirectAsin": true,
+      "title": "JBL Professional CBT 70JE-1-WH Line Array Column Speaker, White",
+      "brand": "JBL",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 559,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B07SC7VWSH",
+      "dealUrl": "https://slickdeals.net/f/20596227-jbl-professional-cbt-70je-1-wh-line-array-column-speaker-white-559?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=JBL%20Professional%20CBT%2070JE-1-WH%20Line%20Array%20Column%20Speaker%2C%20White%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23092845.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "JBL Professional CBT 70JE-1-WH Line Array Column Speaker, White [amazon.com] $559.00 JBL Professional CBT 70JE-1-WH Line Array Column Speaker, White [ amazon.com ] $559.0",
+      "publishedAt": "2026-12-27T21:07:37.000Z",
       "sources": [
         "Slickdeals"
       ],
