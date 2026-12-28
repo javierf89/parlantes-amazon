@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:28:57.001Z",
+  "updatedAt": "2026-12-28T20:37:22.244Z",
   "totalDeals": 146,
   "couponDeals": 14,
   "directAsinDeals": 116,
@@ -9,11 +9,11 @@
     "maxPrice": 2199,
     "byCategory": {
       "portatil": 59,
-      "barra": 26,
+      "barra": 27,
       "hifi": 13,
       "subwoofer": 3,
       "escritorio": 21,
-      "inteligente": 12,
+      "inteligente": 11,
       "fiesta": 10,
       "auto": 2
     },
@@ -27,10 +27,10 @@
       "JBL": 14,
       "LG": 4,
       "Ultimate Ears": 4,
-      "Amazon Echo": 5,
+      "Amazon Echo": 4,
       "Tribit": 1,
       "Bose": 10,
-      "Sony": 14,
+      "Sony": 15,
       "Ultimea": 4,
       "Marshall": 11,
       "PreSonus": 3,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1052
+      "ms": 1080
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 885
+      "ms": 1020
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1046
+      "ms": 1227
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,8 +88,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 911
+      "itemsKept": 10,
+      "ms": 1116
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 868
+      "ms": 1004
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 721
+      "ms": 959
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 972
+      "ms": 902
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 946
+      "ms": 989
     },
     {
       "id": "slickdeals_smart",
@@ -133,8 +133,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 5,
-      "ms": 745
+      "itemsKept": 4,
+      "ms": 955
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 741
+      "ms": 987
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 529
+      "ms": 588
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 577
+      "ms": 627
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 1024
+      "ms": 849
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 870
+      "ms": 882
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 685
+      "ms": 631
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 564
+      "ms": 607
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 599
+      "ms": 625
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 564
+      "ms": 829
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 845
+      "ms": 672
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 958
+      "ms": 1080
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 620
+      "ms": 593
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 324
+      "ms": 320
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 604
+      "ms": 857
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 15,
-      "ms": 334
+      "ms": 552
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 210
+      "ms": 582
     }
   ],
   "deals": [
@@ -1370,41 +1370,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0BFC7WQ6R",
-      "asin": "B0BFC7WQ6R",
-      "hasDirectAsin": true,
-      "title": "Amazon Echo Spot Smart Alarm Clock w/ Alexa (2024 Model, Black)",
-      "brand": "Amazon Echo",
-      "isKnownBrand": true,
-      "category": "inteligente",
-      "categoryLabel": "Inteligente / Wi-Fi",
-      "price": 44.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0BFC7WQ6R",
-      "dealUrl": "https://slickdeals.net/f/20489124-amazon-echo-spot-smart-alarm-clock-w-alexa-2024-model-black-44-99-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Echo%20Spot%20Smart%20Alarm%20Clock%20w%2F%20Alexa%20(2024%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/2/7/3/2/8/0/9/4/300x300/22815183.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon has the Echo Spot smart alarm clock for $44.99 (list $109.99). Sold and shipped by Amazon, free delivery est. Dec 13. This matches its usual sale price; its lowest",
-      "publishedAt": "2026-12-07T01:28:17.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-y1k7e0",
       "asin": null,
       "hasDirectAsin": false,
@@ -1527,7 +1492,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0D6SX8VLQ",
       "dealUrl": "https://slickdeals.net/f/20591553-amazon-echo-dot-max-newest-model-designed-for-alexa-3-colors-49-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Echo%20Dot%20Max%20(newest%20model)%2C%20Designed%20for%20Alexa%2B%20coupon&i=electronics",
-      "image": null,
+      "image": "https://static.slickdealscdn.com/attachment/2/5/4/6/2/4/300x300/23101179.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -5359,6 +5324,41 @@
       "waterproof": false,
       "snippet": "Amazon [amazon.com] has *Sonos Beam G2 + Sub Mini + Era 100 *(Pair) - White for *$1049*. *Shipping is free*. * *Immersive Set with Beam* * Black [amazon.com] * White [ama",
       "publishedAt": "2026-11-30T09:22:57.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GSBXP3XB",
+      "asin": "B0GSBXP3XB",
+      "hasDirectAsin": true,
+      "title": "Sony BRAVIA Theater Trio HT-A8 3-Unit Home Theater Soundbar System",
+      "brand": "Sony",
+      "isKnownBrand": true,
+      "category": "barra",
+      "categoryLabel": "Barras de Sonido",
+      "price": 1398,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GSBXP3XB",
+      "dealUrl": "https://slickdeals.net/f/20599293-sony-bravia-theater-trio-ht-a8-3-unit-home-theater-soundbar-system-1398-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%20BRAVIA%20Theater%20Trio%20HT-A8%203-Unit%20Home%20Theater%20Soundbar%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/5/7/4/5/9/6/3/300x300/23100933.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Amazon [amazon.com] has *Sony BRAVIA Theater Trio HT-A8 3-Unit Home Theater Soundbar System* on sale for *$1398*. *Shipping is free*. *Features:* 360 Spatial Sound Mappin",
+      "publishedAt": "2026-12-28T15:14:08.000Z",
       "sources": [
         "Slickdeals"
       ],
