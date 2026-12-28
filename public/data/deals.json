@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-28T01:56:46.478Z",
-  "totalDeals": 144,
+  "updatedAt": "2026-12-28T09:28:57.001Z",
+  "totalDeals": 146,
   "couponDeals": 14,
-  "directAsinDeals": 115,
+  "directAsinDeals": 116,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 58,
+      "portatil": 59,
       "barra": 26,
       "hifi": 13,
       "subwoofer": 3,
       "escritorio": 21,
-      "inteligente": 11,
+      "inteligente": 12,
       "fiesta": 10,
       "auto": 2
     },
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 24,
+      "Otra marca": 25,
       "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -42,7 +42,7 @@
       "Creative": 1,
       "KRK": 1,
       "Klipsch": 6,
-      "Sonos": 8,
+      "Sonos": 9,
       "Logitech": 1,
       "Yamaha": 3,
       "Samsung": 3,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 978
+      "ms": 1052
     },
     {
       "id": "slickdeals_portable",
@@ -70,8 +70,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 952
+      "itemsKept": 12,
+      "ms": 885
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1208
+      "ms": 1046
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,8 +88,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 1146
+      "itemsKept": 9,
+      "ms": 911
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1052
+      "ms": 868
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 897
+      "ms": 721
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 959
+      "ms": 972
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1168
+      "ms": 946
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 765
+      "ms": 745
     },
     {
       "id": "slickdeals_sonos",
@@ -142,8 +142,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 721
+      "itemsKept": 8,
+      "ms": 741
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 594
+      "ms": 529
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 704
+      "ms": 577
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 882
+      "itemsKept": 7,
+      "ms": 1024
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 854
+      "ms": 870
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 876
+      "ms": 685
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 548
+      "ms": 564
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 840
+      "ms": 599
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 792
+      "ms": 564
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 831
+      "ms": 845
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 1114
+      "ms": 958
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 584
+      "ms": 620
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 401
+      "ms": 324
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 805
+      "ms": 604
     },
     {
       "id": "dealnews_speakers",
@@ -268,8 +268,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 14,
-      "ms": 268
+      "itemsKept": 15,
+      "ms": 334
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 481
+      "ms": 210
     }
   ],
   "deals": [
@@ -2422,6 +2422,41 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1ewrrhj",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Faital Pro 8PR155-8 8-inch 200W RMS Mid-bass Loudspeaker",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 91.17,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22526364.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1797865265-draftworks_img_uue8lrgqc7k3dfdmbgp.jpeg?h=163&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Built for midrange clarity under heavy power, this driver suits anyone assembling a pro audio cabinet or home speaker build that needs to handle 200W without breaking up.",
+      "publishedAt": "2026-12-21T15:01:19.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FKVV8BS9",
       "asin": "B0FKVV8BS9",
       "hasDirectAsin": true,
@@ -4027,6 +4062,41 @@
       "waterproof": false,
       "snippet": "Amazon [amazon.com] has *8\" Yamaha HS8 Powered Studio Monitor *(Black) for *$229.24*. *Shipping is free*. amazon.com/dp/B00DCYMVB2 [amazon.com] Please report the deal if ",
       "publishedAt": "2026-11-26T12:39:52.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GJRV3MZC",
+      "asin": "B0GJRV3MZC",
+      "hasDirectAsin": true,
+      "title": "Sonos Play Portable WiFi & Bluetooth Speaker (Black or White)",
+      "brand": "Sonos",
+      "isKnownBrand": true,
+      "category": "inteligente",
+      "categoryLabel": "Inteligente / Wi-Fi",
+      "price": 239,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GJRV3MZC",
+      "dealUrl": "https://slickdeals.net/f/20598030-239-sonos-play-portable-wifi-bluetooth-speaker-black-or-white-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sonos%20Play%20Portable%20WiFi%20%26%20Bluetooth%20Speaker%20(Black%20or%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23097432.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Amazon [amazon.com] has *Sonos Play Portable WiFi & Bluetooth Speaker *(Black or White) for *$239*. *Shipping is free*. * Black [amazon.com] * White [amazon.com] *** Prev",
+      "publishedAt": "2026-12-28T08:30:26.000Z",
       "sources": [
         "Slickdeals"
       ],
