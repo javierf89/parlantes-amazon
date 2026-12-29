@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T03:29:07.944Z",
-  "totalDeals": 147,
+  "updatedAt": "2026-12-29T11:59:59.628Z",
+  "totalDeals": 145,
   "couponDeals": 14,
-  "directAsinDeals": 117,
+  "directAsinDeals": 115,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 59,
+      "portatil": 57,
       "barra": 27,
       "hifi": 13,
       "subwoofer": 3,
@@ -20,7 +20,7 @@
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 25,
+      "Otra marca": 24,
       "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -30,7 +30,7 @@
       "Amazon Echo": 5,
       "Tribit": 1,
       "Bose": 10,
-      "Sony": 15,
+      "Sony": 14,
       "Ultimea": 4,
       "Marshall": 11,
       "PreSonus": 3,
@@ -61,8 +61,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 1134
+      "itemsKept": 11,
+      "ms": 974
     },
     {
       "id": "slickdeals_portable",
@@ -70,8 +70,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 1013
+      "itemsKept": 11,
+      "ms": 853
     },
     {
       "id": "slickdeals_speaker",
@@ -79,8 +79,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1238
+      "itemsKept": 10,
+      "ms": 884
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 947
+      "ms": 892
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1005
+      "ms": 849
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 934
+      "ms": 735
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 819
+      "ms": 794
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1039
+      "ms": 940
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 770
+      "ms": 736
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 766
+      "ms": 732
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 556
+      "ms": 554
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 562
+      "ms": 489
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 955
+      "itemsKept": 6,
+      "ms": 817
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 886
+      "ms": 730
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 826
+      "ms": 663
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 631
+      "ms": 494
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 685
+      "ms": 639
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 648
+      "ms": 502
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 678
+      "ms": 631
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 857
+      "ms": 795
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 771
+      "ms": 564
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 310
+      "ms": 346
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 745
+      "ms": 973
     },
     {
       "id": "dealnews_speakers",
@@ -268,8 +268,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 20,
-      "itemsKept": 15,
-      "ms": 405
+      "itemsKept": 14,
+      "ms": 438
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 585
+      "ms": 378
     }
   ],
   "deals": [
@@ -1054,37 +1054,36 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GV1ZP3BT",
-      "asin": "B0GV1ZP3BT",
-      "hasDirectAsin": true,
-      "title": "LG xboom Mini Portable Bluetooth Speaker (Gray)",
+      "id": "dealnews-1iyro1r",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "LG xboom Mini Portable Bluetooth Speaker",
       "brand": "LG",
       "isKnownBrand": true,
       "category": "portatil",
       "categoryLabel": "Bluetooth Portátil",
-      "price": 35.99,
-      "originalPrice": 49.99,
-      "discountPct": 28,
-      "savingsUsd": 14,
+      "price": 36,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GV1ZP3BT",
-      "dealUrl": "https://slickdeals.net/f/20571612-lg-xboom-mini-portable-bluetooth-speaker-gray-35-99-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "amazonUrl": "https://www.amazon.com/s?k=LG%20xboom%20Mini%20Portable%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/LG-xboom-Mini-Portable-Bluetooth-Speaker-for-36-free-shipping/22529784.html?iref=rss-c837",
       "couponSearchUrl": "https://www.amazon.com/s?k=LG%20xboom%20Mini%20Portable%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23031126.thumb",
+      "image": "https://d.dlnws.com/64599/1797935456-product-trimmed.jpg?h=250&w=142",
       "coupon": {
         "hasCoupon": true,
         "type": "clip",
         "code": null,
-        "label": "Cupón $14.00 OFF",
+        "label": "Cupón en página",
         "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
       },
       "freeShipping": true,
-      "prime": true,
+      "prime": false,
       "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *LG xboom Mini Portable Bluetooth Speaker (Gray)* on sale for $49.99 - $14.00 off when you 'clip' the coupon [amazon.com] on the product page = *$",
+      "snippet": "At Amazon, get the LG xboom Mini Portable Bluetooth Speaker for $36 when you clip the on-page coupon. It's the best price we could find by $14. Shipping is free. It will ",
       "publishedAt": "2026-12-22T10:31:03.000Z",
       "sources": [
-        "Slickdeals",
         "DealNews"
       ],
       "curatorPick": false
@@ -1756,41 +1755,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0CXKSCY1G",
-      "asin": "B0CXKSCY1G",
-      "hasDirectAsin": true,
-      "title": "Sony ULT Field 1 Wireless Bluetooth Portable Waterproof Speaker(Orange) $68 + Free S&H",
-      "brand": "Sony",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 68,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CXKSCY1G",
-      "dealUrl": "https://slickdeals.net/f/20099979-sony-ult-field-1-wireless-bluetooth-portable-waterproof-speaker-orange-68-free-s-h-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%20ULT%20Field%201%20Wireless%20Bluetooth%20Portable%20Waterproof%20Speaker(Orange)%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/21808005.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": true,
-      "snippet": "Electronic Express via Amazon.com has Sony ULT Field 1 Wireless Bluetooth Portable Waterproof Speaker, Orange for $68. Shipping is free. https://www.amazon.com/dp/B0CXKSC",
-      "publishedAt": "2026-10-05T08:42:15.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-n8gwaq",
       "asin": null,
       "hasDirectAsin": false,
@@ -2422,41 +2386,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1ewrrhj",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Faital Pro 8PR155-8 8-inch 200W RMS Mid-bass Loudspeaker",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 91.17,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22526364.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1797865265-draftworks_img_uue8lrgqc7k3dfdmbgp.jpeg?h=163&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Built for midrange clarity under heavy power, this driver suits anyone assembling a pro audio cabinet or home speaker build that needs to handle 200W without breaking up.",
-      "publishedAt": "2026-12-21T15:01:19.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FKVV8BS9",
       "asin": "B0FKVV8BS9",
       "hasDirectAsin": true,
@@ -2737,6 +2666,41 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0DYB6KMJH",
+      "asin": "B0DYB6KMJH",
+      "hasDirectAsin": true,
+      "title": "Sony ULT Field 3 Wireless Bluetooth Portable Speaker (Black)",
+      "brand": "Sony",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 119,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0DYB6KMJH",
+      "dealUrl": "https://slickdeals.net/f/20602812-sony-ult-field-3-wireless-bluetooth-portable-speaker-black-119-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%20ULT%20Field%203%20Wireless%20Bluetooth%20Portable%20Speaker%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23110671.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "waterproof": false,
+      "snippet": "Amazon [amazon.com] has *Sony ULT Field 3 Wireless Bluetooth Portable Speaker (Black)* for *$119.00*. *Shipping is free* w/ Prime or on $35+ orders. Portable Bluetooth sp",
+      "publishedAt": "2026-12-29T09:08:11.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B088685QVJ",
       "asin": "B088685QVJ",
       "hasDirectAsin": true,
@@ -2871,41 +2835,6 @@
       "waterproof": false,
       "snippet": "Sony SS-CSEM2 Dolby Atmos Enabled Upfiring Height Speakers (Pair) | CS Speaker Home Theater Series, ... [amazon.com] $153.00 Center Channel [amazon.com] $123.00 Floor Sta",
       "publishedAt": "2026-11-16T13:11:56.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DYB6KMJH",
-      "asin": "B0DYB6KMJH",
-      "hasDirectAsin": true,
-      "title": "Sony ULT Field 3 48W Portable Bluetooth Speaker (Black)",
-      "brand": "Sony",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 128,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DYB6KMJH",
-      "dealUrl": "https://slickdeals.net/f/20365980-sony-ult-field-3-48w-portable-bluetooth-speaker-black-128-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%20ULT%20Field%203%2048W%20Portable%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/2/0/5/3/8/1/8/4/300x300/22513092.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Sony ULT Field 3 48W Portable Bluetooth Speaker (Black)* on sale for *$128*. *Shipping is free*. **Available options:** *Forest Gray [amazon.com]",
-      "publishedAt": "2026-11-21T23:34:54.000Z",
       "sources": [
         "Slickdeals"
       ],
