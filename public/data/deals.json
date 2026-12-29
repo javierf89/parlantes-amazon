@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T20:37:22.244Z",
-  "totalDeals": 146,
+  "updatedAt": "2026-12-29T03:29:07.944Z",
+  "totalDeals": 147,
   "couponDeals": 14,
-  "directAsinDeals": 116,
+  "directAsinDeals": 117,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
@@ -13,7 +13,7 @@
       "hifi": 13,
       "subwoofer": 3,
       "escritorio": 21,
-      "inteligente": 11,
+      "inteligente": 12,
       "fiesta": 10,
       "auto": 2
     },
@@ -27,7 +27,7 @@
       "JBL": 14,
       "LG": 4,
       "Ultimate Ears": 4,
-      "Amazon Echo": 4,
+      "Amazon Echo": 5,
       "Tribit": 1,
       "Bose": 10,
       "Sony": 15,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1080
+      "ms": 1134
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1020
+      "ms": 1013
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1227
+      "ms": 1238
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1116
+      "ms": 947
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1004
+      "ms": 1005
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 959
+      "ms": 934
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 902
+      "ms": 819
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 989
+      "ms": 1039
     },
     {
       "id": "slickdeals_smart",
@@ -133,8 +133,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 4,
-      "ms": 955
+      "itemsKept": 5,
+      "ms": 770
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 987
+      "ms": 766
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 588
+      "ms": 556
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 627
+      "ms": 562
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 849
+      "ms": 955
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 882
+      "ms": 886
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 631
+      "ms": 826
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 607
+      "ms": 631
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 625
+      "ms": 685
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 829
+      "ms": 648
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 672
+      "ms": 678
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 1080
+      "ms": 857
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 593
+      "ms": 771
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 320
+      "ms": 310
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 857
+      "ms": 745
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 15,
-      "ms": 552
+      "ms": 405
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 582
+      "ms": 585
     }
   ],
   "deals": [
@@ -2067,6 +2067,41 @@
       "publishedAt": "2026-12-14T21:09:34.000Z",
       "sources": [
         "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0FSR3FQCT",
+      "asin": "B0FSR3FQCT",
+      "hasDirectAsin": true,
+      "title": "Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model) Glacier White and Stand with USB-C charging ports Glacier White",
+      "brand": "Amazon Echo",
+      "isKnownBrand": true,
+      "category": "inteligente",
+      "categoryLabel": "Inteligente / Wi-Fi",
+      "price": 83.98,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0FSR3FQCT",
+      "dealUrl": "https://slickdeals.net/f/20601396-echo-dot-max-bundle-includes-amazon-echo-dot-max-newest-model-glacier-white-and-stand-with-usb-c-charging-ports-glacier-white-83-98?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Echo%20Dot%20Max%20Bundle%3A%20Includes%20Amazon%20Echo%20Dot%20Max%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/23106828.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Amazon has Echo Dot Max Bundle: Includes Amazon Echo Dot Max (newest model) | Glacier White and Stand with USB-C charging ports | Glacier White for $83.98 https://www.ama",
+      "publishedAt": "2026-12-29T00:31:49.000Z",
+      "sources": [
+        "Slickdeals"
       ],
       "curatorPick": false
     },
