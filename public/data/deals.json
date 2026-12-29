@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T11:59:59.628Z",
-  "totalDeals": 145,
-  "couponDeals": 14,
-  "directAsinDeals": 115,
+  "updatedAt": "2026-12-29T19:51:29.548Z",
+  "totalDeals": 143,
+  "couponDeals": 13,
+  "directAsinDeals": 113,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 57,
+      "portatil": 55,
       "barra": 27,
       "hifi": 13,
       "subwoofer": 3,
@@ -29,7 +29,7 @@
       "Ultimate Ears": 4,
       "Amazon Echo": 5,
       "Tribit": 1,
-      "Bose": 10,
+      "Bose": 9,
       "Sony": 14,
       "Ultimea": 4,
       "Marshall": 11,
@@ -41,7 +41,7 @@
       "Onkyo": 1,
       "Creative": 1,
       "KRK": 1,
-      "Klipsch": 6,
+      "Klipsch": 5,
       "Sonos": 9,
       "Logitech": 1,
       "Yamaha": 3,
@@ -52,7 +52,7 @@
       "Bang & Olufsen": 1
     },
     "couponCodeCount": 10,
-    "couponClipCount": 4
+    "couponClipCount": 3
   },
   "sources": [
     {
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 974
+      "ms": 946
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 853
+      "ms": 954
     },
     {
       "id": "slickdeals_speaker",
@@ -79,8 +79,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 884
+      "itemsKept": 8,
+      "ms": 981
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 892
+      "ms": 1155
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 849
+      "ms": 1010
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 735
+      "ms": 868
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 794
+      "ms": 926
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 940
+      "ms": 1160
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 736
+      "ms": 854
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 732
+      "ms": 936
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 554
+      "ms": 787
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 489
+      "ms": 762
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 6,
-      "ms": 817
+      "itemsKept": 7,
+      "ms": 857
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 730
+      "ms": 977
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 663
+      "ms": 742
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 494
+      "ms": 781
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 639
+      "ms": 763
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 502
+      "ms": 759
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 631
+      "ms": 632
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 795
+      "ms": 927
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 564
+      "ms": 582
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 346
+      "ms": 384
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 973
+      "ms": 794
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 438
+      "ms": 612
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 378
+      "ms": 483
     }
   ],
   "deals": [
@@ -1027,13 +1027,13 @@
       "isKnownBrand": true,
       "category": "portatil",
       "categoryLabel": "Bluetooth Portátil",
-      "price": 32,
+      "price": 34.95,
       "originalPrice": 55,
-      "discountPct": 42,
-      "savingsUsd": 23,
+      "discountPct": 36,
+      "savingsUsd": 20.05,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/s?k=JBL%20Go%205%20Waterproof%20Portable%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/products/JBL/JBL-Go-4-Bluetooth-Speaker/488199.html?iref=rss-c837",
+      "dealUrl": "https://www.dealnews.com/products/JBL/JBL-Go-4-Ultra-Portable-Bluetooth-Speaker/566642.html?iref=rss-c837",
       "couponSearchUrl": "https://www.amazon.com/s?k=JBL%20Go%205%20Waterproof%20Portable%20Bluetooth%20Speaker%20coupon&i=electronics",
       "image": "https://d.dlnws.com/64599/1796427510-81mk78bfc2l.jpg?h=250&w=250",
       "coupon": {
@@ -1456,7 +1456,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0FXN2JWST",
       "dealUrl": "https://slickdeals.net/f/20593716-amazon-echo-dot-newest-model-2026-release-w-smart-home-hub-49-99-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Echo%20Dot%20(Newest%20Model%2C%202026%20Release)%20w%2F%20Smart%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/2/7/3/2/8/0/9/4/300x300/23087310.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/4/5/4/3/2/5/300x300/23116476.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -1611,41 +1611,6 @@
       "publishedAt": "2026-12-05T12:07:24.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0H7STWGZY",
-      "asin": "B0H7STWGZY",
-      "hasDirectAsin": true,
-      "title": "Bose SoundLink Micro Speaker Gen 1, Black",
-      "brand": "Bose",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 59,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0H7STWGZY",
-      "dealUrl": "https://slickdeals.net/f/20584929-59-00-bose-soundlink-micro-speaker-gen-1-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Bose%20SoundLink%20Micro%20Speaker%20Gen%201%2C%20Black%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/8/6/7/1/9/300x300/23066976.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon.com [amazon.com] has *Bose (Certified Renewed) SoundLink Micro Speaker Gen 1, Black* on sale for *$59.00*. Amazon.com [ amazon.com ] has Bose (Certified Renewed) S",
-      "publishedAt": "2026-12-24T20:12:06.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
@@ -1959,41 +1924,6 @@
       "waterproof": false,
       "snippet": "Amazon [amazon.com] has *5.25\" PreSonus Eris E5 2-Way Near Field Studio Monitor *(Single) for *$79.99*. *Shipping is free*. *** Previous *Frontpage Deal* at *$90* with *2",
       "publishedAt": "2026-12-05T13:52:44.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0DFHCWZ81",
-      "asin": "B0DFHCWZ81",
-      "hasDirectAsin": true,
-      "title": "Marshall Willen II Portable Bluetooth Speaker (Black or Cream)",
-      "brand": "Marshall",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 79.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0DFHCWZ81",
-      "dealUrl": "https://slickdeals.net/f/20339436-marshall-willen-ii-portable-bluetooth-speaker-black-or-cream-79-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Marshall%20Willen%20II%20Portable%20Bluetooth%20Speaker%20(Black%20or%20Cream)%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22438188.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Marshall Willen II Portable Bluetooth Speaker *on sale for *$79.99*. *Shipping is free.* Available Options: Black / Brass Electronic Express via ",
-      "publishedAt": "2026-11-19T07:47:48.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3192,41 +3122,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0CJ9XJVGL",
-      "asin": "B0CJ9XJVGL",
-      "hasDirectAsin": true,
-      "title": "Klipsch Detroit Portable Bluetooth Speaker (Standard)",
-      "brand": "Klipsch",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 158.24,
-      "originalPrice": 207.6,
-      "discountPct": 24,
-      "savingsUsd": 49.36,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0CJ9XJVGL",
-      "dealUrl": "https://slickdeals.net/f/20571795-klipsch-detroit-portable-bluetooth-speaker-standard-158-24-w-coupon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Klipsch%20Detroit%20Portable%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23031465.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "clip",
-        "code": null,
-        "label": "Cupón $49.36 OFF",
-        "instructions": "Activa la casilla del cupón en la página del producto en Amazon."
-      },
-      "freeShipping": false,
-      "prime": true,
-      "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Klipsch Detroit Portable Bluetooth Speaker (Standard)* on sale for $207.60 - $49.36 off when you 'clip' the coupon [amazon.com] on the product pa",
-      "publishedAt": "2026-12-22T05:06:51.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "dealnews-s6xzmk",
       "asin": null,
       "hasDirectAsin": false,
@@ -4242,6 +4137,41 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B09HTF9D7F",
+      "asin": "B09HTF9D7F",
+      "hasDirectAsin": true,
+      "title": "Marshall Stanmore III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | Record Player Compatible",
+      "brand": "Marshall",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 252.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B09HTF9D7F",
+      "dealUrl": "https://slickdeals.net/f/20603934-marshall-stanmore-iii-bluetooth-home-speaker-cream-loud-stereo-sound-with-bass-and-treble-controls-plug-in-powered-record-player-compatible-252-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Marshall%20Stanmore%20III%20Bluetooth%20Home%20Speaker%20-%20Cream%20Loud%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23113458.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Marshall Stanmore III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | Record Player Compatible | RCA and 3.5mm Aux In",
+      "publishedAt": "2026-12-29T15:36:36.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B07FK2WNW4",
       "asin": "B07FK2WNW4",
       "hasDirectAsin": true,
@@ -4280,7 +4210,7 @@
       "id": "amz-B0CVLD42PD",
       "asin": "B0CVLD42PD",
       "hasDirectAsin": true,
-      "title": "Bose SoundLink Max Portable Speaker",
+      "title": "Bose SoundLink Max Portable Bluetooth Speaker",
       "brand": "Bose",
       "isKnownBrand": true,
       "category": "portatil",
@@ -4305,7 +4235,7 @@
       "prime": false,
       "waterproof": true,
       "snippet": "Amazon [amazon.com] has *Bose SoundLink Max Portable Speaker* for *$275*. *Shipping is free*. * Black [amazon.com] * Blue Dusk [amazon.com] *** Previous *Popular Deal* at",
-      "publishedAt": "2026-12-24T19:11:36.000Z",
+      "publishedAt": "2026-12-29T16:07:57.000Z",
       "sources": [
         "Slickdeals",
         "DealNews"
