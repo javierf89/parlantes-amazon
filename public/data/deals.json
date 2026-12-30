@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-29T19:51:29.548Z",
-  "totalDeals": 143,
-  "couponDeals": 13,
+  "updatedAt": "2026-12-30T01:12:22.449Z",
+  "totalDeals": 142,
+  "couponDeals": 12,
   "directAsinDeals": 113,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 55,
+      "portatil": 56,
       "barra": 27,
-      "hifi": 13,
+      "hifi": 12,
       "subwoofer": 3,
-      "escritorio": 21,
+      "escritorio": 20,
       "inteligente": 12,
       "fiesta": 10,
       "auto": 2
@@ -20,7 +20,7 @@
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 24,
+      "Otra marca": 23,
       "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -51,7 +51,7 @@
       "TCL": 1,
       "Bang & Olufsen": 1
     },
-    "couponCodeCount": 10,
+    "couponCodeCount": 9,
     "couponClipCount": 3
   },
   "sources": [
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 946
+      "ms": 876
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 954
+      "ms": 865
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 981
+      "ms": 1003
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,8 +88,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 1155
+      "itemsKept": 9,
+      "ms": 1097
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1010
+      "ms": 899
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 868
+      "ms": 789
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 926
+      "ms": 900
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1160
+      "ms": 987
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 854
+      "ms": 832
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 936
+      "ms": 1110
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 787
+      "ms": 859
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 762
+      "ms": 583
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 857
+      "itemsKept": 6,
+      "ms": 912
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 977
+      "ms": 841
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 742
+      "ms": 966
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 781
+      "ms": 650
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 763
+      "ms": 964
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 759
+      "ms": 633
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 632
+      "ms": 739
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 927
+      "ms": 934
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 582
+      "ms": 604
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 384
+      "ms": 377
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 794
+      "ms": 743
     },
     {
       "id": "dealnews_speakers",
@@ -269,16 +269,16 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 612
+      "ms": 411
     },
     {
       "id": "dealnews_hometheater",
       "label": "DealNews Home Theater",
       "ok": true,
       "status": 200,
-      "itemsParsed": 2,
-      "itemsKept": 2,
-      "ms": 483
+      "itemsParsed": 1,
+      "itemsKept": 1,
+      "ms": 370
     }
   ],
   "deals": [
@@ -908,41 +908,6 @@
       "waterproof": false,
       "snippet": "HYF Tech via Amazon [amazon.com] has *PWBSLAI T-08 Bluetooth Karaoke Party Speaker w/ 2 Wireless Microphones & LED Lights* on sale for $39.99 - $10 with promo code H6HZOA",
       "publishedAt": "2026-12-10T18:19:07.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0FR7C9FKG",
-      "asin": "B0FR7C9FKG",
-      "hasDirectAsin": true,
-      "title": "Nylavee 14W RMS Bluetooth 5.0 & AUX RGB Desktop Computer Speakers",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "escritorio",
-      "categoryLabel": "Estudio / PC",
-      "price": 29.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0FR7C9FKG",
-      "dealUrl": "https://slickdeals.net/f/19982301-nylavee-14w-rms-bluetooth-5-0-aux-rgb-desktop-computer-speakers-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Nylavee%2014W%20RMS%20Bluetooth%205.0%20%26%20AUX%20RGB%20Desktop%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/3/3/7/1/0/1/3/4/300x300/21521703.thumb",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "code",
-        "code": "LBDPZE5F",
-        "label": "Código promocional",
-        "instructions": "Copia el código LBDPZE5F y pégalo al finalizar la compra en Amazon."
-      },
-      "freeShipping": true,
-      "prime": true,
-      "waterproof": false,
-      "snippet": "NylaveeTech via Amazon [amazon.com] has *Nylavee 14W RMS Bluetooth 5.0 & AUX RGB Desktop Computer Speakers* on sale for $59.99 - 50% with promo code LBDPZE5F = *$29.99*. ",
-      "publishedAt": "2026-09-07T14:43:42.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -3965,7 +3930,7 @@
       "id": "amz-B08NLPX4CW",
       "asin": "B08NLPX4CW",
       "hasDirectAsin": true,
-      "title": "JBL Xtreme 3 - Portable Waterproof Speaker - Blue | Massive JBL Original Pro Sound, 15 Hours of Playtime, IP67 waterproof and dustproof, Wireless Bluetooth Streaming",
+      "title": "JBL Xtreme 4 Portable Waterproof Bluetooth Speaker",
       "brand": "JBL",
       "isKnownBrand": true,
       "category": "portatil",
@@ -3986,13 +3951,14 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": false,
-      "prime": false,
+      "freeShipping": true,
+      "prime": true,
       "waterproof": true,
       "snippet": "Electronics Expo via Amazon has JBL Xtreme 3 - Portable Waterproof Speaker for $239.95 https://www.amazon.com/dp/B08NLPX4CW? Electronics Expo via Amazon has JBL Xtreme 3 ",
-      "publishedAt": "2026-12-07T19:26:48.000Z",
+      "publishedAt": "2026-12-29T19:43:41.000Z",
       "sources": [
-        "Slickdeals"
+        "Slickdeals",
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -4096,6 +4062,41 @@
       "waterproof": false,
       "snippet": "https://www.amazon.com/Marshall-S...FCR59?ref= https://www.amazon.com/Marshall-S...FCR59?ref=",
       "publishedAt": "2026-11-30T10:05:14.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0HBZ5CXFY",
+      "asin": "B0HBZ5CXFY",
+      "hasDirectAsin": true,
+      "title": "msi PRO MP341CQPHG E12 34\" VA 3440x1440(UWQHD) Computer Monitor,120Hz,Adaptive-Sync,HDMI,DisplayPort,Type C,VESA,Height Adjustable,Speaker,1ms,Black",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 249.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0HBZ5CXFY",
+      "dealUrl": "https://slickdeals.net/f/20605695-msi-pro-mp341cqphg-e12-34-va-3440x1440-uwqhd-computer-monitor-120hz-adaptive-sync-hdmi-displayport-type-c-vesa-height-adjustable-speaker-1ms-black-249-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=msi%20PRO%20MP341CQPHG%20E12%2034%22%20VA%203440x1440(UWQHD)%20Computer%20Monitor%2C120Hz%2CAdaptive-Sync%2CHDMI%2CDisplayPort%2CType%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23119098.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "msi PRO MP341CQPHG E12 34\" VA 3440x1440(UWQHD) Computer Monitor,120Hz,Adaptive-Sync,HDMI,DisplayPort,Type C,VESA,Height Adjustable,Speaker,1ms,Black [amazon.com] $249.99 ",
+      "publishedAt": "2026-12-29T23:55:01.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4694,41 +4695,6 @@
       "publishedAt": "2026-12-18T03:07:51.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-3bwz2b",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Vaiyer 6-Channel 6,000W Home Theater Speaker System",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "hifi",
-      "categoryLabel": "Hi-Fi / Bookshelf",
-      "price": 541.49,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Vaiyer%206-Channel%206%2C000W%20Home%20Theater%20Speaker%20System&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22447501.html?iref=rss-c148",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Vaiyer%206-Channel%206%2C000W%20Home%20Theater%20Speaker%20System%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1795987864-draftworks_img_lbvmrthsihunbiokjeg.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Setting up a surround sound system in your living room gets simpler with this 6-channel setup, which gives you front, center, and rear coverage without having to piece to",
-      "publishedAt": "2026-11-29T21:31:15.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
