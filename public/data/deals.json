@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:59:09.916Z",
+  "updatedAt": "2026-12-30T16:56:11.086Z",
   "totalDeals": 141,
   "couponDeals": 12,
   "directAsinDeals": 112,
@@ -8,8 +8,8 @@
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 57,
-      "barra": 27,
+      "portatil": 56,
+      "barra": 28,
       "hifi": 12,
       "subwoofer": 3,
       "escritorio": 20,
@@ -61,8 +61,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 1107
+      "itemsKept": 10,
+      "ms": 989
     },
     {
       "id": "slickdeals_portable",
@@ -70,8 +70,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 861
+      "itemsKept": 10,
+      "ms": 949
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 912
+      "ms": 1101
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 886
+      "ms": 1069
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 804
+      "ms": 894
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 694
+      "ms": 878
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 757
+      "ms": 911
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 852
+      "ms": 964
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 812
+      "ms": 780
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 709
+      "ms": 768
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 494
+      "ms": 775
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 519
+      "ms": 771
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 6,
-      "ms": 946
+      "itemsKept": 5,
+      "ms": 867
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 698
+      "ms": 884
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 598
+      "ms": 863
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 482
+      "ms": 693
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 788
+      "ms": 754
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 576
+      "ms": 743
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 740
+      "ms": 769
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 720
+      "ms": 950
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 533
+      "ms": 813
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 408
+      "ms": 361
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 607
+      "ms": 886
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 377
+      "ms": 517
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 1,
       "itemsKept": 1,
-      "ms": 408
+      "ms": 693
     }
   ],
   "deals": [
@@ -2281,41 +2281,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1ewrrhj",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Faital Pro 8PR155-8 8-inch 200W RMS Mid-bass Loudspeaker",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 91.17,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22526364.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1797865265-draftworks_img_uue8lrgqc7k3dfdmbgp.jpeg?h=163&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Built for midrange clarity under heavy power, this driver suits anyone assembling a pro audio cabinet or home speaker build that needs to handle 200W without breaking up.",
-      "publishedAt": "2026-12-21T15:01:19.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0FKVV8BS9",
       "asin": "B0FKVV8BS9",
       "hasDirectAsin": true,
@@ -3048,6 +3013,41 @@
       "publishedAt": "2026-11-29T23:45:32.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-c10a2y",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Amazon Fire TV Soundbar Plus 3.1-Channel Soundbar w/ Dolby Atmos",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "barra",
+      "categoryLabel": "Barras de Sonido",
+      "price": 150,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Amazon%20Fire%20TV%20Soundbar%20Plus%203.1-Channel%20Soundbar%20w%2F%20Dolby&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Amazon-Fire-TV-Soundbar-Plus-3-1-Channel-Soundbar-w-Dolby-Atmos-for-150-free-shipping/22551050.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Fire%20TV%20Soundbar%20Plus%203.1-Channel%20Soundbar%20w%2F%20Dolby%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1798639084-product-trimmed.jpg?h=152&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "At Amazon, this Fire TV Soundbar Plus costs $150, which is $42 below its 90-day average price. The 3.1-channel soundbar has a built-in subwoofer, supports Dolby Atmos and",
+      "publishedAt": "2026-12-30T13:58:11.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
