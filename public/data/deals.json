@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-30T01:12:22.449Z",
-  "totalDeals": 142,
+  "updatedAt": "2026-12-30T08:59:09.916Z",
+  "totalDeals": 141,
   "couponDeals": 12,
-  "directAsinDeals": 113,
+  "directAsinDeals": 112,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 56,
+      "portatil": 57,
       "barra": 27,
       "hifi": 12,
       "subwoofer": 3,
       "escritorio": 20,
-      "inteligente": 12,
+      "inteligente": 10,
       "fiesta": 10,
       "auto": 2
     },
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 23,
+      "Otra marca": 24,
       "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -42,9 +42,9 @@
       "Creative": 1,
       "KRK": 1,
       "Klipsch": 5,
-      "Sonos": 9,
       "Logitech": 1,
       "Yamaha": 3,
+      "Sonos": 7,
       "Samsung": 3,
       "Hisense": 1,
       "Philips": 1,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 876
+      "ms": 1107
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 865
+      "ms": 861
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1003
+      "ms": 912
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 1097
+      "ms": 886
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 899
+      "ms": 804
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 789
+      "ms": 694
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 900
+      "ms": 757
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 987
+      "ms": 852
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 832
+      "ms": 812
     },
     {
       "id": "slickdeals_sonos",
@@ -142,8 +142,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 1110
+      "itemsKept": 7,
+      "ms": 709
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 859
+      "ms": 494
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 583
+      "ms": 519
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 6,
-      "ms": 912
+      "ms": 946
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 841
+      "ms": 698
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 966
+      "ms": 598
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 650
+      "ms": 482
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 964
+      "ms": 788
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 633
+      "ms": 576
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 739
+      "ms": 740
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 934
+      "ms": 720
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 604
+      "ms": 533
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 377
+      "ms": 408
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 743
+      "ms": 607
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 411
+      "ms": 377
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 1,
       "itemsKept": 1,
-      "ms": 370
+      "ms": 408
     }
   ],
   "deals": [
@@ -2281,6 +2281,41 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1ewrrhj",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Faital Pro 8PR155-8 8-inch 200W RMS Mid-bass Loudspeaker",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 91.17,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22526364.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Faital%20Pro%208PR155-8%208-inch%20200W%20RMS%20Mid-bass%20Loudspeaker%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1797865265-draftworks_img_uue8lrgqc7k3dfdmbgp.jpeg?h=163&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Built for midrange clarity under heavy power, this driver suits anyone assembling a pro audio cabinet or home speaker build that needs to handle 200W without breaking up.",
+      "publishedAt": "2026-12-21T15:01:19.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0FKVV8BS9",
       "asin": "B0FKVV8BS9",
       "hasDirectAsin": true,
@@ -3087,41 +3122,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-s6xzmk",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Sonos Era 100 SL Compact Microphone-Free Speaker",
-      "brand": "Sonos",
-      "isKnownBrand": true,
-      "category": "inteligente",
-      "categoryLabel": "Inteligente / Wi-Fi",
-      "price": 159,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Sonos%20Era%20100%20SL%20Compact%20Microphone-Free%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Sonos-Era-100-SL-Compact-Microphone-Free-Speaker-for-159-free-shipping/22542611.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sonos%20Era%20100%20SL%20Compact%20Microphone-Free%20Speaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1798392597-product-trimmed.jpg?h=250&w=172",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "At Amazon, this Sonos Era 100 SL speaker is $30 off. That price is $16 below its 90-day average. The speaker has no built-in microphone and supports WiFi, Bluetooth, and ",
-      "publishedAt": "2026-12-27T17:30:03.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0CV1V12R7",
       "asin": "B0CV1V12R7",
       "hasDirectAsin": true,
@@ -3361,41 +3361,6 @@
       "waterproof": false,
       "snippet": "Sonus Era 100 in black or white on sale for $179 at Amazon. https://www.amazon.com/dp/B0BW2LVJ4P Sonus Era 100 in black or white on sale for $179 at Amazon. https://www.a",
       "publishedAt": "2026-12-12T23:09:46.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GJRPCLGF",
-      "asin": "B0GJRPCLGF",
-      "hasDirectAsin": true,
-      "title": "Sonos Play Portable WiFi & Bluetooth Speaker",
-      "brand": "Sonos",
-      "isKnownBrand": true,
-      "category": "inteligente",
-      "categoryLabel": "Inteligente / Wi-Fi",
-      "price": 179.2,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GJRPCLGF",
-      "dealUrl": "https://slickdeals.net/f/20393139-sonos-play-portable-wifi-bluetooth-speaker-179-20-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sonos%20Play%20Portable%20WiFi%20%26%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/5/5/7/3/6/2/300x300/22579713.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Sonos Play Portable WiFi & Bluetooth Speaker* for *$179.20*. *Shipping is free*. Product Description from Amazon: Delivers seriously big stereo s",
-      "publishedAt": "2026-11-25T09:37:06.000Z",
       "sources": [
         "Slickdeals"
       ],
