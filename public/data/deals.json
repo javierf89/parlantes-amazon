@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T16:56:11.086Z",
-  "totalDeals": 141,
+  "updatedAt": "2026-12-30T22:41:20.495Z",
+  "totalDeals": 142,
   "couponDeals": 12,
-  "directAsinDeals": 112,
+  "directAsinDeals": 113,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 56,
+      "portatil": 57,
       "barra": 28,
       "hifi": 12,
       "subwoofer": 3,
@@ -26,7 +26,7 @@
       "PWBSLAI": 1,
       "JBL": 14,
       "LG": 4,
-      "Ultimate Ears": 4,
+      "Ultimate Ears": 5,
       "Amazon Echo": 5,
       "Tribit": 1,
       "Bose": 9,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 989
+      "ms": 998
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 949
+      "ms": 955
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1101
+      "ms": 1005
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 1069
+      "ms": 950
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 894
+      "ms": 980
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 878
+      "ms": 822
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 911
+      "ms": 864
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 964
+      "ms": 1028
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 780
+      "ms": 823
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 768
+      "ms": 797
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 775
+      "ms": 605
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 771
+      "ms": 675
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 5,
-      "ms": 867
+      "itemsKept": 6,
+      "ms": 842
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 884
+      "ms": 875
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 863
+      "ms": 696
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 693
+      "ms": 623
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 754
+      "ms": 708
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 743
+      "ms": 701
     },
     {
       "id": "slickdeals_ue",
@@ -223,8 +223,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 769
+      "itemsKept": 9,
+      "ms": 691
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 950
+      "ms": 863
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 813
+      "ms": 606
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 361
+      "ms": 367
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 886
+      "ms": 889
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 517
+      "ms": 402
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 1,
       "itemsKept": 1,
-      "ms": 693
+      "ms": 548
     }
   ],
   "deals": [
@@ -2310,6 +2310,41 @@
       "waterproof": false,
       "snippet": "Amazon [amazon.com] has *PreSonus Eris Accent 50W Powered Bookshelf Speakers (Pair)* on sale for *$97.99*. *Shipping is free*. *Compiled From Merchant's Product... Amazon",
       "publishedAt": "2026-11-19T08:15:56.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0CVFLZS7X",
+      "asin": "B0CVFLZS7X",
+      "hasDirectAsin": true,
+      "title": "Ultimate Ears Boom 4 Portable Bluetooth Speaker, Waterproof - Red Or Lilac~$99.99 @ Amazon",
+      "brand": "Ultimate Ears",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 99.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0CVFLZS7X",
+      "dealUrl": "https://slickdeals.net/f/20609445-ultimate-ears-boom-4-portable-bluetooth-speaker-waterproof-red-or-lilac-99-99-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ultimate%20Ears%20Boom%204%20Portable%20Bluetooth%20Speaker%2C%20Waterproof%20-%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/7/2/9/6/9/0/300x300/23130222.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": true,
+      "snippet": "https://www.amazon.com/dp/B0CVFLZ...uage=en_US Ultimate Ears Boom 4 Portable Bluetooth Speaker, Waterproof - Lilac https://www.amazon.com/dp/B0CVFMJ...uage=en_US My other",
+      "publishedAt": "2026-12-30T21:01:08.000Z",
       "sources": [
         "Slickdeals"
       ],
