@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T22:41:20.495Z",
-  "totalDeals": 142,
+  "updatedAt": "2026-12-31T03:25:59.642Z",
+  "totalDeals": 141,
   "couponDeals": 12,
-  "directAsinDeals": 113,
+  "directAsinDeals": 112,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 57,
+      "portatil": 56,
       "barra": 28,
       "hifi": 12,
       "subwoofer": 3,
@@ -29,10 +29,10 @@
       "Ultimate Ears": 5,
       "Amazon Echo": 5,
       "Tribit": 1,
-      "Bose": 9,
+      "Bose": 8,
       "Sony": 14,
       "Ultimea": 4,
-      "Marshall": 11,
+      "Marshall": 10,
       "PreSonus": 3,
       "Pioneer": 1,
       "Edifier": 4,
@@ -49,7 +49,7 @@
       "Hisense": 1,
       "Philips": 1,
       "TCL": 1,
-      "Bang & Olufsen": 1
+      "Bang & Olufsen": 2
     },
     "couponCodeCount": 9,
     "couponClipCount": 3
@@ -61,8 +61,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 998
+      "itemsKept": 12,
+      "ms": 857
     },
     {
       "id": "slickdeals_portable",
@@ -70,8 +70,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 955
+      "itemsKept": 12,
+      "ms": 972
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1005
+      "ms": 952
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,8 +88,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 950
+      "itemsKept": 10,
+      "ms": 898
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 980
+      "ms": 890
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 822
+      "ms": 722
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 864
+      "ms": 802
     },
     {
       "id": "slickdeals_subwoofer",
@@ -124,8 +124,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 12,
-      "ms": 1028
+      "itemsKept": 13,
+      "ms": 893
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 823
+      "ms": 776
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 797
+      "ms": 766
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 605
+      "ms": 517
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 675
+      "ms": 576
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 6,
-      "ms": 842
+      "itemsKept": 8,
+      "ms": 820
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 875
+      "ms": 759
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 696
+      "ms": 657
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 623
+      "ms": 599
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 15,
-      "ms": 708
+      "ms": 639
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 701
+      "ms": 694
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 691
+      "ms": 618
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 863
+      "ms": 754
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 606
+      "ms": 546
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 367
+      "ms": 349
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 889
+      "ms": 690
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 402
+      "ms": 582
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 1,
       "itemsKept": 1,
-      "ms": 548
+      "ms": 556
     }
   ],
   "deals": [
@@ -2211,41 +2211,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GXH3N61Z",
-      "asin": "B0GXH3N61Z",
-      "hasDirectAsin": true,
-      "title": "Marshall Emberton III Portable Bluetooth Speaker (Black & Silver)",
-      "brand": "Marshall",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 89.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GXH3N61Z",
-      "dealUrl": "https://slickdeals.net/f/20340183-marshall-emberton-iii-portable-bluetooth-speaker-black-silver-89-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Marshall%20Emberton%20III%20Portable%20Bluetooth%20Speaker%20(Black%20%26%20Silver)%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22441062.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Marshall Emberton III Portable Bluetooth Speaker (Black & Silver)* on sale for *$89.99*. *Shipping is free*. *Compiled From Merchant's Product...",
-      "publishedAt": "2026-11-19T08:20:45.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B00OZVGE14",
       "asin": "B00OZVGE14",
       "hasDirectAsin": true,
@@ -3998,41 +3963,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B0GLH9D157",
-      "asin": "B0GLH9D157",
-      "hasDirectAsin": true,
-      "title": "[AC] $249 | Bose Lifestyle Ultra Speaker",
-      "brand": "Bose",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 249,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GLH9D157",
-      "dealUrl": "https://slickdeals.net/f/20592123-ac-249-bose-lifestyle-ultra-speaker-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=%5BAC%5D%20Bose%20Lifestyle%20Ultra%20Speaker%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23084199.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Bose Lifestyle Ultra Speaker* for $299 - $50 at checkout = *$249*. *Shipping is free*. * Black [amazon.com] * White [amazon.com] *Savings* Save $",
-      "publishedAt": "2026-12-26T19:52:19.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B09HTFCR59",
       "asin": "B09HTFCR59",
       "hasDirectAsin": true,
@@ -4489,6 +4419,41 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B09HTF54CM",
+      "asin": "B09HTF54CM",
+      "hasDirectAsin": true,
+      "title": "Marshall Woburn III Bluetooth Home Speaker - Cream/Black",
+      "brand": "Marshall",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 399.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B09HTF54CM",
+      "dealUrl": "https://slickdeals.net/f/20609880-marshall-woburn-iii-bluetooth-home-speaker-cream-loud-stereo-sound-with-bass-and-treble-controls-plug-in-powered-record-player-compatible-399-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Marshall%20Woburn%20III%20Bluetooth%20Home%20Speaker%20-%20Cream%20Loud%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23131431.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Marshall Woburn III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | Record Player Compatible | HDMI, RCA and 3.5mm Au",
+      "publishedAt": "2026-12-30T23:25:49.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B09HTD7R7W",
       "asin": "B09HTD7R7W",
       "hasDirectAsin": true,
@@ -4559,41 +4524,6 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B09HTF54CM",
-      "asin": "B09HTF54CM",
-      "hasDirectAsin": true,
-      "title": "Marshall Woburn III Bluetooth Home Speaker - Cream/Black",
-      "brand": "Marshall",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 399.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B09HTF54CM",
-      "dealUrl": "https://slickdeals.net/f/20343636-399-99-marshall-woburn-iii-bluetooth-home-speaker-cream-black-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Marshall%20Woburn%20III%20Bluetooth%20Home%20Speaker%20-%20Cream%2FBlack%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/2/9/8/1/5/7/1/1/300x300/22453599.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Amazon.com has Marshall Woburn III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | Record Player Compatible | HDMI, R",
-      "publishedAt": "2026-11-19T12:36:52.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B09K4VGR57",
       "asin": "B09K4VGR57",
       "hasDirectAsin": true,
@@ -4643,9 +4573,9 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/dp/B0DYWPJYF1",
-      "dealUrl": "https://slickdeals.net/f/20319204-sony-bravia-theater-bar-6-3-1-2ch-home-theater-soundbar-with-wireless-sub-dual-up-firing-speakers-dolby-atmos-dts-x-surround-sound-bluetooth-center-channel-448-00?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%20BRAVIA%20Theater%20Bar%206%203.1.2ch%20Home%20Theater%20Soundbar%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22376064.thumb",
+      "dealUrl": "https://slickdeals.net/f/20610384-6-3-1-2-channel-sony-bravia-theater-bar-soundbar-w-wireless-subwoofer-dolby-atmos-448-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=6%203.1.2%20Channel%20Sony%20BRAVIA%20Theater%20Bar%20Soundbar%20w%2F%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/23132898.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -4653,11 +4583,11 @@
         "label": null,
         "instructions": null
       },
-      "freeShipping": false,
+      "freeShipping": true,
       "prime": false,
       "waterproof": false,
-      "snippet": "Sony BRAVIA Theater Bar 6 3.1.2ch Home Theater Soundbar with Wireless Sub | Dual up-firing speakers,... [amazon.com]$448.00 System 6 [amazon.com] $548.00 Sony BRAVIA Thea",
-      "publishedAt": "2026-11-16T13:18:36.000Z",
+      "snippet": "Amazon [amazon.com] has *Sony BRAVIA Theater Bar 6 3.1.2ch Soundbar w/ Wireless Subwoofer & Dolby Atmos* on sale for *$448*. *Shipping is free*. *Specs:* Model:... Amazon",
+      "publishedAt": "2026-12-31T02:33:52.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -5184,6 +5114,41 @@
       "waterproof": false,
       "snippet": "Amazon [amazon.com] has *Sonos Beam G2 + Sub Mini + Era 100 *(Pair) - White for *$1049*. *Shipping is free*. * *Immersive Set with Beam* * Black [amazon.com] * White [ama",
       "publishedAt": "2026-11-30T09:22:57.000Z",
+      "sources": [
+        "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0BXPVG917",
+      "asin": "B0BXPVG917",
+      "hasDirectAsin": true,
+      "title": "Bang & Olufsen Beosound A5 Portable Bluetooth Speaker - Dark Oak or Oak",
+      "brand": "Bang & Olufsen",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 1350,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0BXPVG917",
+      "dealUrl": "https://slickdeals.net/f/20610033-bang-olufsen-beosound-a5-portable-bluetooth-speaker-dark-oak-or-oak-1350?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Bang%20%26%20Olufsen%20Beosound%20A5%20Portable%20Bluetooth%20Speaker%20-%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/23131932.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Bang & Olufsen Beosound A5 Portable Bluetooth Speaker $1,350.00 Dark Oak [amazon.com] Oak [amazon.com] Bang & Olufsen Beosound A5 Portable Bluetooth Speaker $1,350.00 Dar",
+      "publishedAt": "2026-12-31T00:33:31.000Z",
       "sources": [
         "Slickdeals"
       ],
