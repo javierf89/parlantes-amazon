@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-31T11:56:14.651Z",
-  "totalDeals": 142,
+  "updatedAt": "2026-12-31T19:36:53.731Z",
+  "totalDeals": 141,
   "couponDeals": 13,
-  "directAsinDeals": 113,
+  "directAsinDeals": 112,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
       "portatil": 56,
-      "barra": 28,
+      "barra": 27,
       "hifi": 12,
       "subwoofer": 3,
       "escritorio": 20,
@@ -30,7 +30,7 @@
       "Amazon Echo": 5,
       "Tribit": 1,
       "Bose": 8,
-      "Sony": 14,
+      "Sony": 13,
       "Ultimea": 4,
       "Marshall": 10,
       "PreSonus": 3,
@@ -61,7 +61,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1128
+      "ms": 929
     },
     {
       "id": "slickdeals_portable",
@@ -70,7 +70,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1217
+      "ms": 831
     },
     {
       "id": "slickdeals_speaker",
@@ -78,8 +78,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 10,
-      "ms": 1370
+      "itemsKept": 9,
+      "ms": 898
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,7 +88,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1058
+      "ms": 772
     },
     {
       "id": "slickdeals_bookshelf",
@@ -97,7 +97,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1461
+      "ms": 685
     },
     {
       "id": "slickdeals_computer",
@@ -106,7 +106,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 1094
+      "ms": 586
     },
     {
       "id": "slickdeals_studio",
@@ -115,7 +115,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1195
+      "ms": 616
     },
     {
       "id": "slickdeals_subwoofer",
@@ -124,7 +124,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1066
+      "ms": 840
     },
     {
       "id": "slickdeals_smart",
@@ -133,7 +133,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 860
+      "ms": 697
     },
     {
       "id": "slickdeals_sonos",
@@ -142,7 +142,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 937
+      "ms": 761
     },
     {
       "id": "slickdeals_party",
@@ -151,7 +151,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 737
+      "ms": 520
     },
     {
       "id": "slickdeals_car",
@@ -160,7 +160,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 892
+      "ms": 483
     },
     {
       "id": "slickdeals_coupon",
@@ -169,7 +169,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 918
+      "ms": 718
     },
     {
       "id": "slickdeals_jbl",
@@ -178,7 +178,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 942
+      "ms": 710
     },
     {
       "id": "slickdeals_soundcore",
@@ -187,7 +187,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 1060
+      "ms": 579
     },
     {
       "id": "slickdeals_tribit",
@@ -196,7 +196,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 714
+      "ms": 477
     },
     {
       "id": "slickdeals_sony",
@@ -204,8 +204,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 15,
-      "ms": 1027
+      "itemsKept": 14,
+      "ms": 459
     },
     {
       "id": "slickdeals_marshall",
@@ -214,7 +214,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 1061
+      "ms": 498
     },
     {
       "id": "slickdeals_ue",
@@ -223,7 +223,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 1119
+      "ms": 793
     },
     {
       "id": "slickdeals_wking",
@@ -232,7 +232,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 914
+      "ms": 758
     },
     {
       "id": "slickdeals_tronsmart",
@@ -241,7 +241,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 691
+      "ms": 462
     },
     {
       "id": "slickdeals_earfun",
@@ -250,7 +250,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 421
+      "ms": 226
     },
     {
       "id": "dealnews_portable",
@@ -259,7 +259,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 436
+      "ms": 720
     },
     {
       "id": "dealnews_speakers",
@@ -268,7 +268,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 175
+      "ms": 574
     },
     {
       "id": "dealnews_hometheater",
@@ -277,7 +277,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 237
+      "ms": 243
     }
   ],
   "deals": [
@@ -730,7 +730,7 @@
       "prime": true,
       "waterproof": true,
       "snippet": "At Amazon, get this Tozo PM1 Wearable Bluetooth Smart Speaker for $20. It's the best deal we could find by $20. It clips onto a bag or belt, has an IP67 waterproof rating",
-      "publishedAt": "2026-12-21T12:09:12.000Z",
+      "publishedAt": "2026-12-31T13:13:17.000Z",
       "sources": [
         "DealNews"
       ],
@@ -4694,41 +4694,6 @@
       "publishedAt": "2026-11-26T18:12:26.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0GSCCJNGY",
-      "asin": "B0GSCCJNGY",
-      "hasDirectAsin": true,
-      "title": "Sony BRAVIA Theater Rear 9 Wireless Rear Speakers for Soundbar SA-RS9 | Compatible with BRAVIA Theater (Trio, Bar 9/8/7)",
-      "brand": "Sony",
-      "isKnownBrand": true,
-      "category": "barra",
-      "categoryLabel": "Barras de Sonido",
-      "price": 548,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0GSCCJNGY",
-      "dealUrl": "https://slickdeals.net/f/20251113-sony-bravia-theater-rear-9-wireless-rear-speakers-for-soundbar-sa-rs9-compatible-with-bravia-theater-trio-bar-9-8-7-548?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Sony%20BRAVIA%20Theater%20Rear%209%20Wireless%20Rear%20Speakers%20for%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/1/1/4/0/3/1/6/300x300/22199613.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Sony BRAVIA Theater Rear 9 Wireless Rear Speakers for Soundbar SA-RS9 [amazon.com] $548.00 Compatible with BRAVIA Theater (Trio, Bar 9/8/7), HT-A7000/A5000/A3000, Direct ",
-      "publishedAt": "2026-11-03T19:27:03.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
