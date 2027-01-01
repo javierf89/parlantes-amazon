@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2027-01-01T01:12:42.972Z",
-  "totalDeals": 141,
-  "couponDeals": 13,
-  "directAsinDeals": 112,
+  "updatedAt": "2027-01-01T09:19:44.112Z",
+  "totalDeals": 142,
+  "couponDeals": 12,
+  "directAsinDeals": 113,
   "cheapestPrice": 9.99,
   "stats": {
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
       "portatil": 58,
-      "barra": 26,
+      "barra": 27,
       "hifi": 12,
       "subwoofer": 3,
       "escritorio": 19,
@@ -20,9 +20,9 @@
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 24,
+      "Otra marca": 23,
       "ION": 1,
-      "Soundcore (Anker)": 8,
+      "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
       "JBL": 14,
@@ -47,12 +47,12 @@
       "Logitech": 1,
       "Yamaha": 3,
       "Sonos": 7,
-      "Samsung": 3,
+      "Samsung": 4,
       "Philips": 1,
       "TCL": 1,
       "Bang & Olufsen": 2
     },
-    "couponCodeCount": 10,
+    "couponCodeCount": 9,
     "couponClipCount": 3
   },
   "sources": [
@@ -63,7 +63,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1025
+      "ms": 820
     },
     {
       "id": "slickdeals_portable",
@@ -72,7 +72,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 914
+      "ms": 926
     },
     {
       "id": "slickdeals_speaker",
@@ -80,8 +80,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 1104
+      "itemsKept": 8,
+      "ms": 1011
     },
     {
       "id": "slickdeals_soundbar",
@@ -90,7 +90,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 928
+      "ms": 855
     },
     {
       "id": "slickdeals_bookshelf",
@@ -99,7 +99,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 955
+      "ms": 921
     },
     {
       "id": "slickdeals_computer",
@@ -108,7 +108,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 893
+      "ms": 652
     },
     {
       "id": "slickdeals_studio",
@@ -117,7 +117,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 933
+      "ms": 705
     },
     {
       "id": "slickdeals_subwoofer",
@@ -126,7 +126,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1196
+      "ms": 820
     },
     {
       "id": "slickdeals_smart",
@@ -135,7 +135,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 861
+      "ms": 820
     },
     {
       "id": "slickdeals_sonos",
@@ -144,7 +144,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 803
+      "ms": 816
     },
     {
       "id": "slickdeals_party",
@@ -153,7 +153,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 590
+      "ms": 538
     },
     {
       "id": "slickdeals_car",
@@ -162,7 +162,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 703
+      "ms": 591
     },
     {
       "id": "slickdeals_coupon",
@@ -170,8 +170,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 1037
+      "itemsKept": 8,
+      "ms": 818
     },
     {
       "id": "slickdeals_jbl",
@@ -180,7 +180,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 784
+      "ms": 833
     },
     {
       "id": "slickdeals_soundcore",
@@ -189,7 +189,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 700
+      "ms": 638
     },
     {
       "id": "slickdeals_tribit",
@@ -198,7 +198,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 882
+      "ms": 693
     },
     {
       "id": "slickdeals_sony",
@@ -207,7 +207,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 750
+      "ms": 783
     },
     {
       "id": "slickdeals_marshall",
@@ -216,7 +216,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 616
+      "ms": 566
     },
     {
       "id": "slickdeals_ue",
@@ -225,7 +225,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 812
+      "ms": 645
     },
     {
       "id": "slickdeals_wking",
@@ -234,7 +234,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 817
+      "ms": 779
     },
     {
       "id": "slickdeals_tronsmart",
@@ -243,7 +243,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 601
+      "ms": 572
     },
     {
       "id": "slickdeals_earfun",
@@ -252,7 +252,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 382
+      "ms": 298
     },
     {
       "id": "dealnews_portable",
@@ -261,7 +261,7 @@
       "status": 200,
       "itemsParsed": 21,
       "itemsKept": 21,
-      "ms": 939
+      "ms": 727
     },
     {
       "id": "dealnews_speakers",
@@ -270,7 +270,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 479
+      "ms": 594
     },
     {
       "id": "dealnews_hometheater",
@@ -279,7 +279,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 416
+      "ms": 678
     }
   ],
   "deals": [
@@ -774,6 +774,41 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-52960y",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Soundcore Select 4 Go Bluetooth Shower Speaker",
+      "brand": "Soundcore (Anker)",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 21.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Soundcore%20Select%204%20Go%20Bluetooth%20Shower%20Speaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/Soundcore-Select-4-Go-Bluetooth-Shower-Speaker-for-22-free-shipping-w-Prime/22430568.html?iref=rss-c837",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Soundcore%20Select%204%20Go%20Bluetooth%20Shower%20Speaker%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1795600439-product-trimmed.jpg?h=250&w=207",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "waterproof": true,
+      "snippet": "Update: The price has changed to $21.99 since this was originally published. This Soundcore Select 4 Go Bluetooth shower speaker is $20. That's $2 less than when we last ",
+      "publishedAt": "2026-11-25T09:54:04.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "slickdeals-7fxqeg",
       "asin": null,
       "hasDirectAsin": false,
@@ -843,41 +878,6 @@
         "DealNews"
       ],
       "curatorPick": true
-    },
-    {
-      "id": "dealnews-wiciyo",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Portable Bluetooth Speaker and Torch Flame Lamp",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 29.99,
-      "originalPrice": 50,
-      "discountPct": 40,
-      "savingsUsd": 20.01,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Portable%20Bluetooth%20Speaker%20and%20Torch%20Flame%20Lamp&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Portable-Bluetooth-Speaker-and-Torch-Flame-Lamp-for-30-free-shipping-w-Prime/22512541.html?iref=rss-c837",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Portable%20Bluetooth%20Speaker%20and%20Torch%20Flame%20Lamp%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1797522981-draftworks_img_got5q14gbqnrcmnkfng.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": true,
-        "type": "code",
-        "code": "Z4V4J7B8",
-        "label": "Código promocional",
-        "instructions": "Copia el código Z4V4J7B8 y pégalo al finalizar la compra en Amazon."
-      },
-      "freeShipping": true,
-      "prime": true,
-      "waterproof": false,
-      "snippet": "This doubles as a mood light and speaker, so it works well for patios or bedside use when you want ambient light without reaching for a separate lamp, and it's $20 (40%) ",
-      "publishedAt": "2026-12-17T15:58:41.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
     },
     {
       "id": "amz-B0FB8QTZL6",
@@ -4483,7 +4483,7 @@
       "freeShipping": false,
       "prime": false,
       "waterproof": false,
-      "snippet": "Marshall Woburn III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | Record Player Compatible | HDMI, RCA and 3.5mm Au",
+      "snippet": "Marshall Woburn III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls... [amazon.com]$399.99 Marshall Woburn III Bluetooth Home Speaker - C",
       "publishedAt": "2026-12-30T23:25:49.000Z",
       "sources": [
         "Slickdeals"
@@ -4802,6 +4802,41 @@
       "publishedAt": "2026-12-10T19:00:10.000Z",
       "sources": [
         "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "amz-B0GL1VHWVY",
+      "asin": "B0GL1VHWVY",
+      "hasDirectAsin": true,
+      "title": "Samsung Q-Series Soundbar HW-QS90H All-in-One Soundbar, Built-in Woofers",
+      "brand": "Samsung",
+      "isKnownBrand": true,
+      "category": "barra",
+      "categoryLabel": "Barras de Sonido",
+      "price": 597.99,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0GL1VHWVY",
+      "dealUrl": "https://slickdeals.net/f/20614932-597-99-samsung-q-series-soundbar-hw-qs90h-all-in-one-soundbar-built-in-woofers-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20Q-Series%20Soundbar%20HW-QS90H%20All-in-One%20Soundbar%2C%20Built-in%20Woofers%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/1/1/7/1/5/2/7/300x300/23144220.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": false,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Amazon [amazon.com] has *Samsung Q-Series Soundbar HW-QS90H All-in-One Soundbar, Built-in Woofers* for *$597.99*. *Shipping is free*. amazon.com/dp/B0GL1VHWVY [amazon.com",
+      "publishedAt": "2027-01-01T08:16:44.000Z",
+      "sources": [
+        "Slickdeals"
       ],
       "curatorPick": false
     },
