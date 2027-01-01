@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:36:53.731Z",
+  "updatedAt": "2027-01-01T01:12:42.972Z",
   "totalDeals": 141,
   "couponDeals": 13,
   "directAsinDeals": 112,
@@ -8,11 +8,11 @@
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 56,
-      "barra": 27,
+      "portatil": 58,
+      "barra": 26,
       "hifi": 12,
       "subwoofer": 3,
-      "escritorio": 20,
+      "escritorio": 19,
       "inteligente": 10,
       "fiesta": 11,
       "auto": 2
@@ -20,13 +20,15 @@
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 25,
-      "Soundcore (Anker)": 9,
+      "Otra marca": 24,
+      "ION": 1,
+      "Soundcore (Anker)": 8,
       "Tozo": 1,
       "PWBSLAI": 1,
       "JBL": 14,
       "LG": 5,
       "Ultimate Ears": 5,
+      "Pyle": 1,
       "Amazon Echo": 5,
       "Tribit": 1,
       "Bose": 8,
@@ -61,7 +63,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 929
+      "ms": 1025
     },
     {
       "id": "slickdeals_portable",
@@ -70,7 +72,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 831
+      "ms": 914
     },
     {
       "id": "slickdeals_speaker",
@@ -79,7 +81,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 898
+      "ms": 1104
     },
     {
       "id": "slickdeals_soundbar",
@@ -88,7 +90,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 772
+      "ms": 928
     },
     {
       "id": "slickdeals_bookshelf",
@@ -97,7 +99,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 685
+      "ms": 955
     },
     {
       "id": "slickdeals_computer",
@@ -106,7 +108,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 586
+      "ms": 893
     },
     {
       "id": "slickdeals_studio",
@@ -115,7 +117,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 616
+      "ms": 933
     },
     {
       "id": "slickdeals_subwoofer",
@@ -124,7 +126,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 840
+      "ms": 1196
     },
     {
       "id": "slickdeals_smart",
@@ -133,7 +135,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 697
+      "ms": 861
     },
     {
       "id": "slickdeals_sonos",
@@ -142,7 +144,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 761
+      "ms": 803
     },
     {
       "id": "slickdeals_party",
@@ -151,7 +153,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 520
+      "ms": 590
     },
     {
       "id": "slickdeals_car",
@@ -160,7 +162,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 483
+      "ms": 703
     },
     {
       "id": "slickdeals_coupon",
@@ -169,7 +171,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 718
+      "ms": 1037
     },
     {
       "id": "slickdeals_jbl",
@@ -178,7 +180,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 710
+      "ms": 784
     },
     {
       "id": "slickdeals_soundcore",
@@ -187,7 +189,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 579
+      "ms": 700
     },
     {
       "id": "slickdeals_tribit",
@@ -196,7 +198,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 477
+      "ms": 882
     },
     {
       "id": "slickdeals_sony",
@@ -205,7 +207,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 459
+      "ms": 750
     },
     {
       "id": "slickdeals_marshall",
@@ -214,7 +216,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 498
+      "ms": 616
     },
     {
       "id": "slickdeals_ue",
@@ -223,7 +225,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 793
+      "ms": 812
     },
     {
       "id": "slickdeals_wking",
@@ -232,7 +234,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 758
+      "ms": 817
     },
     {
       "id": "slickdeals_tronsmart",
@@ -241,7 +243,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 462
+      "ms": 601
     },
     {
       "id": "slickdeals_earfun",
@@ -250,16 +252,16 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 226
+      "ms": 382
     },
     {
       "id": "dealnews_portable",
       "label": "DealNews Portátiles",
       "ok": true,
       "status": 200,
-      "itemsParsed": 20,
-      "itemsKept": 20,
-      "ms": 720
+      "itemsParsed": 21,
+      "itemsKept": 21,
+      "ms": 939
     },
     {
       "id": "dealnews_speakers",
@@ -268,7 +270,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 574
+      "ms": 479
     },
     {
       "id": "dealnews_hometheater",
@@ -277,7 +279,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 243
+      "ms": 416
     }
   ],
   "deals": [
@@ -597,6 +599,41 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-xr4qvd",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Ion Audio Slam Jam IPX7 Waterproof Bluetooth Speaker",
+      "brand": "ION",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 19.5,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Ion%20Audio%20Slam%20Jam%20IPX7%20Waterproof%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554305.html?iref=rss-c837",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Ion%20Audio%20Slam%20Jam%20IPX7%20Waterproof%20Bluetooth%20Speaker%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1798747290-draftworks_img_shdbsgdmh7i19mgaaea.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "waterproof": true,
+      "snippet": "Pool days and backyard gatherings are where this one makes sense, since the IPX7 rating means splashes or a dunk won't take it out of commission. Buy Now at Amazon Featur",
+      "publishedAt": "2026-12-31T20:01:40.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0B9Y6HLHG",
       "asin": "B0B9Y6HLHG",
       "hasDirectAsin": true,
@@ -702,10 +739,10 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-1g4h85e",
+      "id": "dealnews-1ip4628",
       "asin": null,
       "hasDirectAsin": false,
-      "title": "Tozo PM1 Wearable Bluetooth Smart Speaker",
+      "title": "Tozo PM1 Wearable Bluetooth Smart Speaker for",
       "brand": "Tozo",
       "isKnownBrand": true,
       "category": "inteligente",
@@ -716,7 +753,7 @@
       "savingsUsd": 0,
       "currency": "USD",
       "amazonUrl": "https://www.amazon.com/s?k=Tozo%20PM1%20Wearable%20Bluetooth%20Smart%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Tozo-PM1-Wearable-Bluetooth-Smart-Speaker-for-20-free-shipping-w-Prime/22526165.html?iref=rss-c837",
+      "dealUrl": "https://www.dealnews.com/Tozo-PM1-Wearable-Bluetooth-Smart-Speaker-for-20-w-Prime-free-shipping-w-Prime/22554308.html?iref=rss-c837",
       "couponSearchUrl": "https://www.amazon.com/s?k=Tozo%20PM1%20Wearable%20Bluetooth%20Smart%20Speaker%20coupon&i=electronics",
       "image": "https://d.dlnws.com/64599/1797854945-71wobhjuhil.jpg?h=250&w=250",
       "coupon": {
@@ -729,43 +766,8 @@
       "freeShipping": true,
       "prime": true,
       "waterproof": true,
-      "snippet": "At Amazon, get this Tozo PM1 Wearable Bluetooth Smart Speaker for $20. It's the best deal we could find by $20. It clips onto a bag or belt, has an IP67 waterproof rating",
-      "publishedAt": "2026-12-31T13:13:17.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": true
-    },
-    {
-      "id": "dealnews-52960y",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Soundcore Select 4 Go Bluetooth Shower Speaker",
-      "brand": "Soundcore (Anker)",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 21.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Soundcore%20Select%204%20Go%20Bluetooth%20Shower%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Soundcore-Select-4-Go-Bluetooth-Shower-Speaker-for-22-free-shipping-w-Prime/22430568.html?iref=rss-c837",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Soundcore%20Select%204%20Go%20Bluetooth%20Shower%20Speaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1795600439-product-trimmed.jpg?h=250&w=207",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "waterproof": true,
-      "snippet": "Update: The price has changed to $21.99 since this was originally published. This Soundcore Select 4 Go Bluetooth shower speaker is $20. That's $2 less than when we last ",
-      "publishedAt": "2026-11-25T09:54:04.000Z",
+      "snippet": "At Amazon, Prime members get this Tozo PM1 Wearable Bluetooth Smart Speaker for $20. It's the best deal we could find by $20. It clips onto a bag or belt, has an IP67 wat",
+      "publishedAt": "2026-12-31T20:08:51.000Z",
       "sources": [
         "DealNews"
       ],
@@ -1088,6 +1090,41 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-1tgojsg",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Pyle Indoor & Outdoor Waterproof Speaker Pair",
+      "brand": "Pyle",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 37,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Pyle%20Indoor%20%26%20Outdoor%20Waterproof%20Speaker%20Pair&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/products/Pyle/Pyle-Indoor-Outdoor-Waterproof-Speaker-Pair/578299.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Pyle%20Indoor%20%26%20Outdoor%20Waterproof%20Speaker%20Pair%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1798761734-61ihll2kptl.jpg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": true,
+      "snippet": "Amazon offers the Pyle Indoor & Outdoor Waterproof Speaker Pair for $37.40. That's a $22 low. Shipping is free. Buy Now at Amazon Features Up to 300 watts peak power and ",
+      "publishedAt": "2027-01-01T00:04:56.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "slickdeals-1xz2vg1",
       "asin": null,
       "hasDirectAsin": false,
@@ -1294,6 +1331,41 @@
       "publishedAt": "2026-11-21T08:00:43.000Z",
       "sources": [
         "Slickdeals"
+      ],
+      "curatorPick": false
+    },
+    {
+      "id": "dealnews-13s7he2",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "DS18 PRO-GM8.4B 8-inch 580W Midrange Loudspeaker",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 41.95,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=DS18%20PRO-GM8.4B%208-inch%20580W%20Midrange%20Loudspeaker&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554285.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=DS18%20PRO-GM8.4B%208-inch%20580W%20Midrange%20Loudspeaker%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1798746357-draftworks_img_kjfdtr05vmuhflbcfab.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Anyone building or upgrading a car audio system will want this for solid midrange clarity without blowing the budget on a single driver, since it handles up to 580 watts ",
+      "publishedAt": "2026-12-31T19:46:08.000Z",
+      "sources": [
+        "DealNews"
       ],
       "curatorPick": false
     },
@@ -1509,41 +1581,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-zkimyp",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Vibeadio 2-in-1 Detachable Bluetooth Soundbar",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "barra",
-      "categoryLabel": "Barras de Sonido",
-      "price": 56.99,
-      "originalPrice": 100,
-      "discountPct": 43,
-      "savingsUsd": 43.01,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Vibeadio%202-in-1%20Detachable%20Bluetooth%20Soundbar&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22527105.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Vibeadio%202-in-1%20Detachable%20Bluetooth%20Soundbar%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1794882695-draftworks_img_4kcs4anrtvsu9lmkhff.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Splitting into two standalone speakers for stereo separation around the room is the main selling point here, which works well if you want more flexible placement than a f",
-      "publishedAt": "2026-12-22T02:31:47.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0H4YHG7ZM",
       "asin": "B0H4YHG7ZM",
       "hasDirectAsin": true,
@@ -1719,41 +1756,6 @@
       "curatorPick": false
     },
     {
-      "id": "dealnews-n8gwaq",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Gravity SP 3102 Height-Adjustable Studio Monitor Stand",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "escritorio",
-      "categoryLabel": "Estudio / PC",
-      "price": 69.95,
-      "originalPrice": 93.85,
-      "discountPct": 25,
-      "savingsUsd": 23.9,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Gravity%20SP%203102%20Height-Adjustable%20Studio%20Monitor%20Stand&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22532722.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Gravity%20SP%203102%20Height-Adjustable%20Studio%20Monitor%20Stand%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1798030875-draftworks_img_0oij4rbio8jdejfgbon.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Studio monitors and speaker stands often get sold separately, but this one solves the height mismatch that leaves your mixes sounding off, especially useful if you're set",
-      "publishedAt": "2026-12-23T13:01:26.000Z",
-      "sources": [
-        "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
       "id": "amz-B0GHRSHDT1",
       "asin": "B0GHRSHDT1",
       "hasDirectAsin": true,
@@ -1824,6 +1826,42 @@
       "curatorPick": false
     },
     {
+      "id": "amz-B0F3QSJCCD",
+      "asin": "B0F3QSJCCD",
+      "hasDirectAsin": true,
+      "title": "LG xboom Bounce Core by will.i.am IP67 Portable Bluetooth Speaker (Black)",
+      "brand": "LG",
+      "isKnownBrand": true,
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
+      "price": 75,
+      "originalPrice": null,
+      "discountPct": null,
+      "savingsUsd": 0,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/dp/B0F3QSJCCD",
+      "dealUrl": "https://www.dealnews.com/LG-xboom-Bounce-Core-Portable-Bluetooth-Speaker-for-75-free-shipping-w-Prime/22554348.html?iref=rss-c837",
+      "couponSearchUrl": "https://www.amazon.com/s?k=LG%20xboom%20Bounce%20Core%20by%20will.i.am%20IP67%20Portable%20Bluetooth%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23134368.thumb",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": true,
+      "waterproof": true,
+      "snippet": "Amazon [amazon.com] has *LG xboom Bounce Core by will.i.am IP67 Portable Bluetooth Speaker (Black)* for *$75.03*. *Shipping is free* w/ Prime or on $35+ orders. Portable ",
+      "publishedAt": "2026-12-31T20:33:28.000Z",
+      "sources": [
+        "Slickdeals",
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "dealnews-tkp1j1",
       "asin": null,
       "hasDirectAsin": false,
@@ -1855,41 +1893,6 @@
       "publishedAt": "2026-11-29T15:14:02.000Z",
       "sources": [
         "DealNews"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "amz-B0F3QSJCCD",
-      "asin": "B0F3QSJCCD",
-      "hasDirectAsin": true,
-      "title": "LG xboom Bounce Core by will.i.am IP67 Portable Bluetooth Speaker (Black)",
-      "brand": "LG",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 75.03,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B0F3QSJCCD",
-      "dealUrl": "https://slickdeals.net/f/20611044-lg-xboom-bounce-core-by-will-i-am-ip67-portable-bluetooth-speaker-black-75-03?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=LG%20xboom%20Bounce%20Core%20by%20will.i.am%20IP67%20Portable%20Bluetooth%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/3/2/8/3/7/2/3/1/300x300/23134368.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": false,
-      "prime": true,
-      "waterproof": true,
-      "snippet": "Amazon [amazon.com] has *LG xboom Bounce Core by will.i.am IP67 Portable Bluetooth Speaker (Black)* for *$75.03*. *Shipping is free* w/ Prime or on $35+ orders. Portable ",
-      "publishedAt": "2026-12-31T06:31:35.000Z",
-      "sources": [
-        "Slickdeals"
       ],
       "curatorPick": false
     },
