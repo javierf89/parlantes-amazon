@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T17:56:16.471Z",
-  "totalDeals": 142,
+  "updatedAt": "2027-01-01T23:20:34.959Z",
+  "totalDeals": 141,
   "couponDeals": 12,
   "directAsinDeals": 113,
   "cheapestPrice": 9.99,
@@ -8,7 +8,7 @@
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 59,
+      "portatil": 58,
       "barra": 27,
       "hifi": 11,
       "subwoofer": 3,
@@ -21,7 +21,6 @@
       "AsperX": 2,
       "Amazon Basics": 2,
       "Otra marca": 23,
-      "ION": 1,
       "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -63,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 911
+      "ms": 1240
     },
     {
       "id": "slickdeals_portable",
@@ -72,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1085
+      "ms": 1168
     },
     {
       "id": "slickdeals_speaker",
@@ -81,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 853
+      "ms": 1195
     },
     {
       "id": "slickdeals_soundbar",
@@ -90,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 886
+      "ms": 1053
     },
     {
       "id": "slickdeals_bookshelf",
@@ -99,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 811
+      "ms": 1009
     },
     {
       "id": "slickdeals_computer",
@@ -108,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 686
+      "ms": 905
     },
     {
       "id": "slickdeals_studio",
@@ -117,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 758
+      "ms": 1152
     },
     {
       "id": "slickdeals_subwoofer",
@@ -126,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 959
+      "ms": 1074
     },
     {
       "id": "slickdeals_smart",
@@ -135,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 718
+      "ms": 1083
     },
     {
       "id": "slickdeals_sonos",
@@ -144,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 777
+      "ms": 962
     },
     {
       "id": "slickdeals_party",
@@ -153,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 550
+      "ms": 713
     },
     {
       "id": "slickdeals_car",
@@ -162,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 490
+      "ms": 814
     },
     {
       "id": "slickdeals_coupon",
@@ -170,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 7,
-      "ms": 734
+      "itemsKept": 8,
+      "ms": 887
     },
     {
       "id": "slickdeals_jbl",
@@ -180,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 729
+      "ms": 909
     },
     {
       "id": "slickdeals_soundcore",
@@ -189,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 611
+      "ms": 845
     },
     {
       "id": "slickdeals_tribit",
@@ -198,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 480
+      "ms": 678
     },
     {
       "id": "slickdeals_sony",
@@ -207,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 616
+      "ms": 796
     },
     {
       "id": "slickdeals_marshall",
@@ -216,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 531
+      "ms": 728
     },
     {
       "id": "slickdeals_ue",
@@ -225,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 620
+      "ms": 1073
     },
     {
       "id": "slickdeals_wking",
@@ -234,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 796
+      "ms": 947
     },
     {
       "id": "slickdeals_tronsmart",
@@ -243,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 527
+      "ms": 660
     },
     {
       "id": "slickdeals_earfun",
@@ -252,16 +251,16 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 374
+      "ms": 401
     },
     {
       "id": "dealnews_portable",
       "label": "DealNews Portátiles",
       "ok": true,
       "status": 200,
-      "itemsParsed": 21,
-      "itemsKept": 21,
-      "ms": 676
+      "itemsParsed": 20,
+      "itemsKept": 20,
+      "ms": 563
     },
     {
       "id": "dealnews_speakers",
@@ -270,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 241
+      "ms": 317
     },
     {
       "id": "dealnews_hometheater",
@@ -279,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 270
+      "ms": 329
     }
   ],
   "deals": [
@@ -595,41 +594,6 @@
       "publishedAt": "2026-12-08T17:04:31.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-xr4qvd",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Ion Audio Slam Jam IPX7 Waterproof Bluetooth Speaker",
-      "brand": "ION",
-      "isKnownBrand": true,
-      "category": "portatil",
-      "categoryLabel": "Bluetooth Portátil",
-      "price": 19.5,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Ion%20Audio%20Slam%20Jam%20IPX7%20Waterproof%20Bluetooth%20Speaker&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/s313/Amazon/22554305.html?iref=rss-c837",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Ion%20Audio%20Slam%20Jam%20IPX7%20Waterproof%20Bluetooth%20Speaker%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1798747290-draftworks_img_shdbsgdmh7i19mgaaea.jpeg?h=250&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": true,
-      "waterproof": true,
-      "snippet": "Pool days and backyard gatherings are where this one makes sense, since the IPX7 rating means splashes or a dunk won't take it out of commission. Buy Now at Amazon Featur",
-      "publishedAt": "2026-12-31T20:01:40.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
