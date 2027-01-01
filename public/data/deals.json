@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:19:44.112Z",
+  "updatedAt": "2027-01-01T17:56:16.471Z",
   "totalDeals": 142,
   "couponDeals": 12,
   "directAsinDeals": 113,
@@ -8,9 +8,9 @@
     "minPrice": 9.99,
     "maxPrice": 2199,
     "byCategory": {
-      "portatil": 58,
+      "portatil": 59,
       "barra": 27,
-      "hifi": 12,
+      "hifi": 11,
       "subwoofer": 3,
       "escritorio": 19,
       "inteligente": 10,
@@ -37,9 +37,10 @@
       "Marshall": 10,
       "PreSonus": 3,
       "Pioneer": 1,
-      "Edifier": 4,
+      "Edifier": 3,
       "Beats": 1,
       "Polk Audio": 1,
+      "Samsung": 5,
       "Onkyo": 1,
       "Creative": 1,
       "KRK": 1,
@@ -47,7 +48,6 @@
       "Logitech": 1,
       "Yamaha": 3,
       "Sonos": 7,
-      "Samsung": 4,
       "Philips": 1,
       "TCL": 1,
       "Bang & Olufsen": 2
@@ -62,8 +62,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 13,
-      "ms": 820
+      "itemsKept": 12,
+      "ms": 911
     },
     {
       "id": "slickdeals_portable",
@@ -72,7 +72,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 926
+      "ms": 1085
     },
     {
       "id": "slickdeals_speaker",
@@ -80,8 +80,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 1011
+      "itemsKept": 9,
+      "ms": 853
     },
     {
       "id": "slickdeals_soundbar",
@@ -90,7 +90,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 855
+      "ms": 886
     },
     {
       "id": "slickdeals_bookshelf",
@@ -99,7 +99,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 921
+      "ms": 811
     },
     {
       "id": "slickdeals_computer",
@@ -108,7 +108,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 652
+      "ms": 686
     },
     {
       "id": "slickdeals_studio",
@@ -117,7 +117,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 705
+      "ms": 758
     },
     {
       "id": "slickdeals_subwoofer",
@@ -126,7 +126,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 820
+      "ms": 959
     },
     {
       "id": "slickdeals_smart",
@@ -135,7 +135,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 820
+      "ms": 718
     },
     {
       "id": "slickdeals_sonos",
@@ -144,7 +144,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 816
+      "ms": 777
     },
     {
       "id": "slickdeals_party",
@@ -153,7 +153,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 538
+      "ms": 550
     },
     {
       "id": "slickdeals_car",
@@ -162,7 +162,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 591
+      "ms": 490
     },
     {
       "id": "slickdeals_coupon",
@@ -170,8 +170,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 818
+      "itemsKept": 7,
+      "ms": 734
     },
     {
       "id": "slickdeals_jbl",
@@ -180,7 +180,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 833
+      "ms": 729
     },
     {
       "id": "slickdeals_soundcore",
@@ -189,7 +189,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 638
+      "ms": 611
     },
     {
       "id": "slickdeals_tribit",
@@ -198,7 +198,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 693
+      "ms": 480
     },
     {
       "id": "slickdeals_sony",
@@ -207,7 +207,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 783
+      "ms": 616
     },
     {
       "id": "slickdeals_marshall",
@@ -216,7 +216,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 566
+      "ms": 531
     },
     {
       "id": "slickdeals_ue",
@@ -224,8 +224,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 9,
-      "ms": 645
+      "itemsKept": 8,
+      "ms": 620
     },
     {
       "id": "slickdeals_wking",
@@ -234,7 +234,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 779
+      "ms": 796
     },
     {
       "id": "slickdeals_tronsmart",
@@ -243,7 +243,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 572
+      "ms": 527
     },
     {
       "id": "slickdeals_earfun",
@@ -252,7 +252,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 298
+      "ms": 374
     },
     {
       "id": "dealnews_portable",
@@ -261,7 +261,7 @@
       "status": 200,
       "itemsParsed": 21,
       "itemsKept": 21,
-      "ms": 727
+      "ms": 676
     },
     {
       "id": "dealnews_speakers",
@@ -270,7 +270,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 594
+      "ms": 241
     },
     {
       "id": "dealnews_hometheater",
@@ -279,7 +279,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 678
+      "ms": 270
     }
   ],
   "deals": [
@@ -2668,23 +2668,23 @@
       "curatorPick": false
     },
     {
-      "id": "amz-B088685QVJ",
-      "asin": "B088685QVJ",
+      "id": "amz-B0DZBM59JV",
+      "asin": "B0DZBM59JV",
       "hasDirectAsin": true,
-      "title": "Edifier R1280Ts Powered Bookshelf Speakers - 2.0 Stereo Active Near Field Monitors",
-      "brand": "Edifier",
+      "title": "$119.99 Samsung - 27\" S39GD Series Curved FHD 100Hz Monitor with Built-in Speakers - Black",
+      "brand": "Samsung",
       "isKnownBrand": true,
-      "category": "hifi",
-      "categoryLabel": "Hi-Fi / Bookshelf",
+      "category": "portatil",
+      "categoryLabel": "Bluetooth Portátil",
       "price": 119.99,
       "originalPrice": null,
       "discountPct": null,
       "savingsUsd": 0,
       "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/dp/B088685QVJ",
-      "dealUrl": "https://slickdeals.net/f/20324316-edifier-r1280ts-powered-bookshelf-speakers-2-0-stereo-active-near-field-monitors-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Edifier%20R1280Ts%20Powered%20Bookshelf%20Speakers%20-%202.0%20Stereo%20Active%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/6/2/0/0/0/9/300x300/22391211.thumb",
+      "amazonUrl": "https://www.amazon.com/dp/B0DZBM59JV",
+      "dealUrl": "https://slickdeals.net/f/20615373-119-99-samsung-27-s39gd-series-curved-fhd-100hz-monitor-with-built-in-speakers-black?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Samsung%20-%2027%22%20S39GD%20Series%20Curved%20FHD%20100Hz%20Monitor%20coupon&i=electronics",
+      "image": "https://static.slickdealscdn.com/attachment/2/1/9/3/4/6/6/300x300/23145978.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -2695,8 +2695,8 @@
       "freeShipping": false,
       "prime": false,
       "waterproof": false,
-      "snippet": "Edifier Online Store via Amazon has Edifier R1280Ts Powered Bookshelf Speakers - 2.0 Stereo Active Near Field Monitors - Studio Monitor Speaker - 42 Watts RMS with Subwoo",
-      "publishedAt": "2026-11-17T03:28:48.000Z",
+      "snippet": "https://www.bestbuy.com/product/s...J3ZYG25S9Z Also available at Amazon https://www.amazon.com/Samsung-Mu...r=1-1&th=1 https://www.bestbuy.com/product/s...J3ZYG25S9Z Also",
+      "publishedAt": "2027-01-01T11:24:51.000Z",
       "sources": [
         "Slickdeals"
       ],
@@ -4319,7 +4319,7 @@
       "id": "amz-B0BVSTLM9Z",
       "asin": "B0BVSTLM9Z",
       "hasDirectAsin": true,
-      "title": "Klipsch R-50PM 5.25\" Powered Bookshelf Speakers",
+      "title": "Klipsch R-50PM 5.25\" Powered Bookshelf Speakers (Black)",
       "brand": "Klipsch",
       "isKnownBrand": true,
       "category": "hifi",
@@ -4332,7 +4332,7 @@
       "amazonUrl": "https://www.amazon.com/dp/B0BVSTLM9Z",
       "dealUrl": "https://slickdeals.net/f/20492523-klipsch-r-50pm-5-25-powered-bookshelf-speakers-389-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "couponSearchUrl": "https://www.amazon.com/s?k=Klipsch%20R-50PM%205.25%22%20Powered%20Bookshelf%20Speakers%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/1/4/8/5/3/3/0/300x300/22824957.thumb",
+      "image": "https://static.slickdealscdn.com/attachment/4/0/4/0/3/4/4/300x300/23145489.thumb",
       "coupon": {
         "hasCoupon": false,
         "type": "none",
@@ -4341,10 +4341,10 @@
         "instructions": null
       },
       "freeShipping": true,
-      "prime": false,
+      "prime": true,
       "waterproof": false,
-      "snippet": "Amazon [amazon.com] has *Klipsch R-50PM 5.25\" Powered Bookshelf Speakers* (Black) on sale for *$389.99*. *Shipping is free*. Sweetwater [sweetwater.com] has *Klipsch R-50",
-      "publishedAt": "2026-12-07T17:34:40.000Z",
+      "snippet": "Amazon [amazon.com] has *Klipsch R-50PM 5.25\" Powered Bookshelf Speakers (Black)* on sale for *$419.99*. *Shipping is free*. *Don't have Amazon Prime?* Students can get a",
+      "publishedAt": "2027-01-01T09:52:02.000Z",
       "sources": [
         "Slickdeals"
       ],
