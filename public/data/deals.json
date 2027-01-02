@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:54:26.065Z",
+  "updatedAt": "2027-01-02T11:57:39.925Z",
   "totalDeals": 140,
   "couponDeals": 12,
   "directAsinDeals": 113,
@@ -9,10 +9,10 @@
     "maxPrice": 2199,
     "byCategory": {
       "portatil": 58,
-      "barra": 27,
+      "barra": 26,
       "hifi": 11,
       "subwoofer": 3,
-      "escritorio": 19,
+      "escritorio": 20,
       "inteligente": 10,
       "fiesta": 10,
       "auto": 2
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1102
+      "ms": 853
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 933
+      "ms": 797
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 948
+      "ms": 915
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 902
+      "ms": 911
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 893
+      "ms": 874
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 730
+      "ms": 762
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 837
+      "ms": 826
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 915
+      "ms": 962
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 792
+      "ms": 782
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 775
+      "ms": 779
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 506
+      "ms": 542
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 562
+      "ms": 543
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 901
+      "ms": 837
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 802
+      "ms": 749
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 622
+      "ms": 657
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 686
+      "ms": 523
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 613
+      "ms": 581
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 678
+      "ms": 549
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 641
+      "ms": 604
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 890
+      "ms": 741
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 578
+      "ms": 509
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 324
+      "ms": 288
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 574
+      "ms": 766
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 645
+      "ms": 643
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 438
+      "ms": 471
     }
   ],
   "deals": [
@@ -1720,6 +1720,41 @@
       "curatorPick": false
     },
     {
+      "id": "dealnews-n8gwaq",
+      "asin": null,
+      "hasDirectAsin": false,
+      "title": "Gravity SP 3102 Height-Adjustable Studio Monitor Stand",
+      "brand": "Otra marca",
+      "isKnownBrand": false,
+      "category": "escritorio",
+      "categoryLabel": "Estudio / PC",
+      "price": 69.95,
+      "originalPrice": 93.85,
+      "discountPct": 25,
+      "savingsUsd": 23.9,
+      "currency": "USD",
+      "amazonUrl": "https://www.amazon.com/s?k=Gravity%20SP%203102%20Height-Adjustable%20Studio%20Monitor%20Stand&i=electronics&s=price-asc-rank",
+      "dealUrl": "https://www.dealnews.com/s313/Amazon/22532722.html?iref=rss-c147",
+      "couponSearchUrl": "https://www.amazon.com/s?k=Gravity%20SP%203102%20Height-Adjustable%20Studio%20Monitor%20Stand%20coupon&i=electronics",
+      "image": "https://d.dlnws.com/64599/1798030875-draftworks_img_0oij4rbio8jdejfgbon.jpeg?h=250&w=250",
+      "coupon": {
+        "hasCoupon": false,
+        "type": "none",
+        "code": null,
+        "label": null,
+        "instructions": null
+      },
+      "freeShipping": true,
+      "prime": false,
+      "waterproof": false,
+      "snippet": "Studio monitors and speaker stands often get sold separately, but this one solves the height mismatch that leaves your mixes sounding off, especially useful if you're set",
+      "publishedAt": "2026-12-23T13:01:26.000Z",
+      "sources": [
+        "DealNews"
+      ],
+      "curatorPick": false
+    },
+    {
       "id": "amz-B0GHRSHDT1",
       "asin": "B0GHRSHDT1",
       "hasDirectAsin": true,
@@ -3014,41 +3049,6 @@
       "publishedAt": "2026-11-29T23:45:32.000Z",
       "sources": [
         "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "dealnews-c10a2y",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Amazon Fire TV Soundbar Plus 3.1-Channel Soundbar w/ Dolby Atmos",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "barra",
-      "categoryLabel": "Barras de Sonido",
-      "price": 150,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Amazon%20Fire%20TV%20Soundbar%20Plus%203.1-Channel%20Soundbar%20w%2F%20Dolby&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://www.dealnews.com/Amazon-Fire-TV-Soundbar-Plus-3-1-Channel-Soundbar-w-Dolby-Atmos-for-150-free-shipping/22551050.html?iref=rss-c147",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Amazon%20Fire%20TV%20Soundbar%20Plus%203.1-Channel%20Soundbar%20w%2F%20Dolby%20coupon&i=electronics",
-      "image": "https://d.dlnws.com/64599/1798639084-product-trimmed.jpg?h=152&w=250",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "At Amazon, this Fire TV Soundbar Plus costs $150, which is $42 below its 90-day average price. The 3.1-channel soundbar has a built-in subwoofer, supports Dolby Atmos and",
-      "publishedAt": "2026-12-30T13:58:11.000Z",
-      "sources": [
-        "DealNews"
       ],
       "curatorPick": false
     },
