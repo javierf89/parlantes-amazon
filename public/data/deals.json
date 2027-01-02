@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:57:39.925Z",
+  "updatedAt": "2027-01-02T18:03:32.975Z",
   "totalDeals": 140,
   "couponDeals": 12,
   "directAsinDeals": 113,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 853
+      "ms": 915
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 797
+      "ms": 889
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 915
+      "ms": 994
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 911
+      "ms": 1154
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 874
+      "ms": 890
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 762
+      "ms": 784
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 826
+      "ms": 881
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 962
+      "ms": 957
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 782
+      "ms": 911
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 779
+      "ms": 818
     },
     {
       "id": "slickdeals_party",
@@ -152,7 +152,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 542
+      "ms": 529
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 543
+      "ms": 565
     },
     {
       "id": "slickdeals_coupon",
@@ -169,8 +169,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 8,
-      "ms": 837
+      "itemsKept": 7,
+      "ms": 843
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 749
+      "ms": 765
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 657
+      "ms": 794
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 523
+      "ms": 569
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 581
+      "ms": 656
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 549
+      "ms": 625
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 604
+      "ms": 661
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 741
+      "ms": 804
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 509
+      "ms": 586
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 288
+      "ms": 415
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 766
+      "ms": 510
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 643
+      "ms": 170
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 471
+      "ms": 206
     }
   ],
   "deals": [
