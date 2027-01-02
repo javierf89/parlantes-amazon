@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:20:34.959Z",
-  "totalDeals": 141,
+  "updatedAt": "2027-01-02T04:54:26.065Z",
+  "totalDeals": 140,
   "couponDeals": 12,
   "directAsinDeals": 113,
   "cheapestPrice": 9.99,
@@ -14,13 +14,13 @@
       "subwoofer": 3,
       "escritorio": 19,
       "inteligente": 10,
-      "fiesta": 11,
+      "fiesta": 10,
       "auto": 2
     },
     "byBrand": {
       "AsperX": 2,
       "Amazon Basics": 2,
-      "Otra marca": 23,
+      "Otra marca": 22,
       "Soundcore (Anker)": 9,
       "Tozo": 1,
       "PWBSLAI": 1,
@@ -62,7 +62,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 12,
-      "ms": 1240
+      "ms": 1102
     },
     {
       "id": "slickdeals_portable",
@@ -71,7 +71,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1168
+      "ms": 933
     },
     {
       "id": "slickdeals_speaker",
@@ -80,7 +80,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 9,
-      "ms": 1195
+      "ms": 948
     },
     {
       "id": "slickdeals_soundbar",
@@ -89,7 +89,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1053
+      "ms": 902
     },
     {
       "id": "slickdeals_bookshelf",
@@ -98,7 +98,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1009
+      "ms": 893
     },
     {
       "id": "slickdeals_computer",
@@ -107,7 +107,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 19,
-      "ms": 905
+      "ms": 730
     },
     {
       "id": "slickdeals_studio",
@@ -116,7 +116,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 10,
-      "ms": 1152
+      "ms": 837
     },
     {
       "id": "slickdeals_subwoofer",
@@ -125,7 +125,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 13,
-      "ms": 1074
+      "ms": 915
     },
     {
       "id": "slickdeals_smart",
@@ -134,7 +134,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 5,
-      "ms": 1083
+      "ms": 792
     },
     {
       "id": "slickdeals_sonos",
@@ -143,7 +143,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 7,
-      "ms": 962
+      "ms": 775
     },
     {
       "id": "slickdeals_party",
@@ -151,8 +151,8 @@
       "ok": true,
       "status": 200,
       "itemsParsed": 25,
-      "itemsKept": 11,
-      "ms": 713
+      "itemsKept": 10,
+      "ms": 506
     },
     {
       "id": "slickdeals_car",
@@ -161,7 +161,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 3,
-      "ms": 814
+      "ms": 562
     },
     {
       "id": "slickdeals_coupon",
@@ -170,7 +170,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 887
+      "ms": 901
     },
     {
       "id": "slickdeals_jbl",
@@ -179,7 +179,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 909
+      "ms": 802
     },
     {
       "id": "slickdeals_soundcore",
@@ -188,7 +188,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 11,
-      "ms": 845
+      "ms": 622
     },
     {
       "id": "slickdeals_tribit",
@@ -197,7 +197,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 1,
-      "ms": 678
+      "ms": 686
     },
     {
       "id": "slickdeals_sony",
@@ -206,7 +206,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 14,
-      "ms": 796
+      "ms": 613
     },
     {
       "id": "slickdeals_marshall",
@@ -215,7 +215,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 17,
-      "ms": 728
+      "ms": 678
     },
     {
       "id": "slickdeals_ue",
@@ -224,7 +224,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 8,
-      "ms": 1073
+      "ms": 641
     },
     {
       "id": "slickdeals_wking",
@@ -233,7 +233,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 947
+      "ms": 890
     },
     {
       "id": "slickdeals_tronsmart",
@@ -242,7 +242,7 @@
       "status": 200,
       "itemsParsed": 25,
       "itemsKept": 0,
-      "ms": 660
+      "ms": 578
     },
     {
       "id": "slickdeals_earfun",
@@ -251,7 +251,7 @@
       "status": 200,
       "itemsParsed": 6,
       "itemsKept": 0,
-      "ms": 401
+      "ms": 324
     },
     {
       "id": "dealnews_portable",
@@ -260,7 +260,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 20,
-      "ms": 563
+      "ms": 574
     },
     {
       "id": "dealnews_speakers",
@@ -269,7 +269,7 @@
       "status": 200,
       "itemsParsed": 20,
       "itemsKept": 14,
-      "ms": 317
+      "ms": 645
     },
     {
       "id": "dealnews_hometheater",
@@ -278,7 +278,7 @@
       "status": 200,
       "itemsParsed": 2,
       "itemsKept": 2,
-      "ms": 329
+      "ms": 438
     }
   ],
   "deals": [
@@ -2661,41 +2661,6 @@
       "waterproof": false,
       "snippet": "https://www.bestbuy.com/product/s...J3ZYG25S9Z Also available at Amazon https://www.amazon.com/Samsung-Mu...r=1-1&th=1 https://www.bestbuy.com/product/s...J3ZYG25S9Z Also",
       "publishedAt": "2027-01-01T11:24:51.000Z",
-      "sources": [
-        "Slickdeals"
-      ],
-      "curatorPick": false
-    },
-    {
-      "id": "slickdeals-1y6ccmp",
-      "asin": null,
-      "hasDirectAsin": false,
-      "title": "Hukkmela Karaoke Machine for Adults Portable Party Speaker with 2 Microphones Black",
-      "brand": "Otra marca",
-      "isKnownBrand": false,
-      "category": "fiesta",
-      "categoryLabel": "Fiesta / Exterior",
-      "price": 119.99,
-      "originalPrice": null,
-      "discountPct": null,
-      "savingsUsd": 0,
-      "currency": "USD",
-      "amazonUrl": "https://www.amazon.com/s?k=Hukkmela%20Karaoke%20Machine%20for%20Adults%20Portable%20Party%20Speaker%20with&i=electronics&s=price-asc-rank",
-      "dealUrl": "https://slickdeals.net/f/19968540-hukkmela-karaoke-machine-for-adults-portable-party-speaker-with-2-microphones-black-119-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-      "couponSearchUrl": "https://www.amazon.com/s?k=Hukkmela%20Karaoke%20Machine%20for%20Adults%20Portable%20Party%20Speaker%20with%20coupon&i=electronics",
-      "image": "https://static.slickdealscdn.com/attachment/9/8/6/1/7/8/300x300/21492555.thumb",
-      "coupon": {
-        "hasCoupon": false,
-        "type": "none",
-        "code": null,
-        "label": null,
-        "instructions": null
-      },
-      "freeShipping": true,
-      "prime": false,
-      "waterproof": false,
-      "snippet": "Hukkmela Karaoke Machine for Adults Portable Party Speaker with 2 Microphones Black $119.99 + Free Shipping Hukkmela via Amazon has Hukkmela Karaoke Machine on sale for $",
-      "publishedAt": "2026-09-04T03:52:34.000Z",
       "sources": [
         "Slickdeals"
       ],
